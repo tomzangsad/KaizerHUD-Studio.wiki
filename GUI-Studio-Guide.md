@@ -1,4 +1,4 @@
-# GUI Studio Guide / คู่มือการใช้งาน GUI Studio
+# GUI Studio Guide
 
 [English](#english) · [ภาษาไทย](#ภาษาไทย)
 

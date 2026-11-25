@@ -1,4 +1,4 @@
-# Keyboard Shortcuts & Tips / ปุ่มลัดและเคล็ดลับการใช้งาน
+# Keyboard Shortcuts & Tips
 
 [English](#english) · [ภาษาไทย](#ภาษาไทย)
 

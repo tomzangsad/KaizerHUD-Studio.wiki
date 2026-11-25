@@ -1,4 +1,4 @@
-# HUD Studio — Overview & Interface / ภาพรวมและโครงสร้างหน้าจอ
+# HUD Studio — Overview & Interface
 
 [English](#english) · [ภาษาไทย](#ภาษาไทย)
 
@@ -38,7 +38,7 @@ Keep large HUD projects organized by sorting elements into **Groups** (editor-on
 
 - **Group Dropdown:** At the top of the Elements list — click to filter or switch groups.
 - **Add Group (`+`):** Creates a new group.
-- **Delete Group (`✕`):** Deletes the current group and moves its elements back into `"Main"`.
+- **Delete Group (`X`):** Deletes the current group and moves its elements back into `"Main"`.
 - **Move Elements Between Groups:** Select an element and change **General → Group** in the right panel.
 
 ### Namespace
@@ -88,7 +88,7 @@ Sets the folder name for textures inside the exported resource pack (default: `c
 
 - **กล่องเลือก Group:** อยู่บนสุดของแผง Elements ด้านซ้าย ใช้สลับดูเฉพาะกลุ่ม
 - **ปุ่ม `+` (สร้างกลุ่ม):** สร้าง Group ใหม่
-- **ปุ่ม `✕` (ลบกลุ่ม):** ลบ Group ปัจจุบัน (Element ข้างในไม่หาย จะถูกย้ายกลับไปกลุ่ม `"Main"` อัตโนมัติ)
+- **ปุ่ม `X` (ลบกลุ่ม):** ลบ Group ปัจจุบัน (Element ข้างในไม่หาย จะถูกย้ายกลับไปกลุ่ม `"Main"` อัตโนมัติ)
 - **ย้าย Element เข้ากลุ่ม:** คลิกเลือก Element แล้วเปลี่ยนค่าในแผงขวาที่ **General → Group**
 
 ### Namespace

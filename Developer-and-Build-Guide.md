@@ -1,4 +1,4 @@
-# Developer & Build Guide / คู่มือนักพัฒนา (Fork, Clone & Build)
+# Developer & Build Guide
 
 [English](#english) · [ภาษาไทย](#ภาษาไทย)
 

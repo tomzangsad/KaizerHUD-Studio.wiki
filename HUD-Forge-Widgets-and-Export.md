@@ -22,7 +22,7 @@ Replace the vanilla Minecraft Bedrock hotbar slots and selection outline with a 
 
 - Click **Upload Widgets** in the left panel.
 - Accepts a legacy **`widgets.png`** (`182×22` px or `256×256` spritesheet) — also automatically imported from `1.20.2+` `sprites/hud/` resource packs during Java HUD Import.
-- > ⚠️ **Common mistake:** Do **NOT** use the regular **Image (`I`)** tool for hotbar slot textures. Always use **Widgets Upload** so the hotbar slots and highlight map properly in Bedrock JSON UI.
+- **Common mistake:** Do **NOT** use the regular **Image (`I`)** tool for hotbar slot textures. Always use **Widgets Upload** so the hotbar slots and highlight map properly in Bedrock JSON UI.
 - If you do not upload a custom `widgets.png`, Bedrock uses the default Minecraft hotbar.
 
 ---
@@ -54,7 +54,7 @@ Inside the Export window, select how `KaizerMultiBar` sends live data to Bedrock
 | **Boss bar** *(default)* | Streams HUD state via bossbar (`boss_bars`) | Persistent updates that never clash with other plugins' messages; recommended with `PacketEvents 2.14+` |
 | **Title** | Sends HUD updates via hidden title (`kz_hud_store` remembers last state) | Leaving all other plugins' bossbars untouched; fewest plugin conflicts |
 
-> ⚠️ Validation check: every **Scoreboard Text (`T`)** must have a PAPI placeholder filled in, and built-in **Status Bar (`B`)** types cannot be duplicated.
+> **Warning:** Validation check: every **Scoreboard Text (`T`)** must have a PAPI placeholder filled in, and built-in **Status Bar (`B`)** types cannot be duplicated.
 
 #### Optional Java HUD Export
 Tick **Also export Java HUD config** in the Export dialog to export a matching **BetterHud** or **MythicHUD** configuration + resource pack alongside your `.mcpack` (supports **ItemsAdder**, **Nexo**, **Oraxen**, or standalone zip).
@@ -79,7 +79,7 @@ Tick **Also export Java HUD config** in the Export dialog to export a matching *
 
 - กดปุ่ม **Upload Widgets** ในแผงด้านซ้าย
 - รองรับไฟล์ชื่อ **`widgets.png`** (`182×22 px` หรือ `256×256 px` — และถ้านำเข้าแพ็ค Java 1.20.2+ ระบบจะดึงจาก `sprites/hud/` ให้อัตโนมัติ)
-- > ⚠️ **ข้อผิดพลาดที่พบบ่อย:** **ห้าม** ใช้เครื่องมือ **Image (`I`)** ใส่รูป Hotbar เพราะรูปจะไม่ผูกกับช่องไอเทมจริง ต้องใช้ **Widgets Upload** เท่านั้น
+- **ข้อผิดพลาดที่พบบ่อย:** **ห้าม** ใช้เครื่องมือ **Image (`I`)** ใส่รูป Hotbar เพราะรูปจะไม่ผูกกับช่องไอเทมจริง ต้องใช้ **Widgets Upload** เท่านั้น
 - หากไม่อัปโหลด `widgets.png` เกมจะใช้แถบ Hotbar มาตรฐานของ Minecraft ตามปกติ
 
 ---
@@ -111,7 +111,7 @@ Tick **Also export Java HUD config** in the Export dialog to export a matching *
 | **Boss bar** *(ค่าเริ่มต้น)* | ส่งข้อมูลผ่าน Boss bar (`boss_bars`) | ข้อมูลค้างตลอดเวลา ไม่ทับข้อความปลั๊กอินอื่น แนะนำลง `PacketEvents 2.14+` เพิ่ม |
 | **Title** | ส่งผ่าน Title แบบซ่อน (`kz_hud_store` จำค่าล่าสุดไว้) | ต้องการให้ Boss bar ของปลั๊กอินอื่นแสดงได้ตามปกติ ชนกับปลั๊กอินอื่นน้อยที่สุด |
 
-> ⚠️ **เงื่อนไขก่อน Export:** Text ทุกชิ้นต้องใส่ PAPI Placeholder ให้ครบ และห้ามมี Status Bar พื้นฐานซ้ำชนิดกัน
+> **เงื่อนไขก่อน Export:** Text ทุกชิ้นต้องใส่ PAPI Placeholder ให้ครบ และห้ามมี Status Bar พื้นฐานซ้ำชนิดกัน
 
 #### ส่งออกฝั่ง Java พร้อมกัน (ตัวเลือกเสริม)
 ในหน้าต่าง Export เดียวกัน สามารถติ๊ก **Also export Java HUD config** เพื่อสร้างไฟล์ config + resource pack สำหรับ **BetterHud** หรือ **MythicHUD** (รองรับ **ItemsAdder**, **Nexo**, **Oraxen** หรือ zip แยก) ควบคู่ไปกับ `.mcpack` ได้เลย

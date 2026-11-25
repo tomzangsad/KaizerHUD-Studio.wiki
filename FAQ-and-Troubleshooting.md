@@ -1,4 +1,4 @@
-# FAQ & Troubleshooting / คำถามที่พบบ่อยและวิธีแก้ปัญหา
+# FAQ & Troubleshooting
 
 [English](#english) · [ภาษาไทย](#ภาษาไทย)
 

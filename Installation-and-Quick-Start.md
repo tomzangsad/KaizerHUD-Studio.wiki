@@ -1,4 +1,4 @@
-# Installation & Quick Start / ดาวน์โหลดและเริ่มต้นใช้งาน
+# Installation & Quick Start
 
 [English](#english) · [ภาษาไทย](#ภาษาไทย)
 

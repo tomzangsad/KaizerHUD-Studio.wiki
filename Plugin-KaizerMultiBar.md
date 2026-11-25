@@ -14,8 +14,8 @@
 
 | Dependency | Status | Notes |
 |---|---|---|
-| **Paper / Purpur / Folia** `1.21.x – 26.x` | ✅ Required | Built on Java 21 (`folia-supported: true`) |
-| **GeyserMC** + **Floodgate** | ✅ Required | Detects Bedrock players cleanly without touching Java players |
+| **Paper / Purpur / Folia** `1.21.x – 26.x` | Required | Built on Java 21 (`folia-supported: true`) |
+| **GeyserMC** + **Floodgate** | Required | Detects Bedrock players cleanly without touching Java players |
 | **PlaceholderAPI** | Recommended | Required for PAPI text slots, custom bars, and visibility conditions |
 | **PacketEvents** `2.14+` | Recommended | Keeps KaizerMultiBar's boss bar on top when using the `bossbar` channel |
 
@@ -127,8 +127,8 @@ If you run a Java HUD plugin alongside KaizerMultiBar, disable its output for Be
 
 | ปลั๊กอิน | สถานะ | หมายเหตุ |
 |---|---|---|
-| **Paper / Purpur / Folia** `1.21.x – 26.x` | ✅ จำเป็น | บิลด์ด้วย Java 21 และรองรับ Folia (`folia-supported: true`) |
-| **GeyserMC** + **Floodgate** | ✅ จำเป็น | ตรวจจับผู้เล่น Bedrock อัตโนมัติ (ไม่รบกวนผู้เล่น Java) |
+| **Paper / Purpur / Folia** `1.21.x – 26.x` | จำเป็น | บิลด์ด้วย Java 21 และรองรับ Folia (`folia-supported: true`) |
+| **GeyserMC** + **Floodgate** | จำเป็น | ตรวจจับผู้เล่น Bedrock อัตโนมัติ (ไม่รบกวนผู้เล่น Java) |
 | **PlaceholderAPI** | แนะนำ | ต้องมีหากใช้ข้อความ PAPI, Custom bar หรือเงื่อนไข Visibility |
 | **PacketEvents** `2.14+` | แนะนำ | ช่วยดัน bossbar ของเราให้อยู่บนสุดเมื่อใช้โหมด `bossbar` |
 

@@ -1,4 +1,4 @@
-# Properties, 3×3 Grid & Visibility Conditions / คุณสมบัติ, ตาราง 3×3 และเงื่อนไข PAPI
+# Properties, 3×3 Grid & Visibility Conditions
 
 [English](#english) · [ภาษาไทย](#ภาษาไทย)
 
@@ -31,7 +31,7 @@ Every element has a **Name** field (display label inside the editor) and **Group
 
 In Minecraft Bedrock JSON UI, the **Anchor** defines the **reference point** from which an element's offset `(X, Y)` is measured.
 
-> ⚠️ **Common mistake:** Dragging an element to the bottom-right corner while leaving the anchor set to `top_left`. It may look fine at one window size, then drift off-screen on phones, tablets, or ultrawide monitors!
+> **Common mistake:** Dragging an element to the bottom-right corner while leaving the anchor set to `top_left`. It may look fine at one window size, then drift off-screen on phones, tablets, or ultrawide monitors!
 
 The editor divides the `480×270` preview canvas into a **3×3 Grid** (toggle with the **Grid** button; enabled by default). Dragging an element into a zone updates its anchor automatically:
 
@@ -123,7 +123,7 @@ conditions:
 
 ใน Minecraft Bedrock JSON UI ค่า **Anchor** คือ **"จุดอ้างอิง"** ที่ใช้วัดระยะ Offset `(X, Y)` ของ Element
 
-> ⚠️ **ข้อผิดพลาดที่พบบ่อย:** ลาก Element ไปวางมุมล่างขวา แต่ลืมเปลี่ยน Anchor จาก `top_left` — ในโปรแกรมอาจดูตรง แต่พอไปเปิดบนมือถือ แท็บเล็ต หรือจอคอมอัตราส่วนอื่น ตำแหน่งจะเพี้ยนหรือหลุดจอครับ!
+> **ข้อผิดพลาดที่พบบ่อย:** ลาก Element ไปวางมุมล่างขวา แต่ลืมเปลี่ยน Anchor จาก `top_left` — ในโปรแกรมอาจดูตรง แต่พอไปเปิดบนมือถือ แท็บเล็ต หรือจอคอมอัตราส่วนอื่น ตำแหน่งจะเพี้ยนหรือหลุดจอครับ!
 
 ตัวโปรแกรมแบ่งหน้าจอ Preview (`480×270`) เป็น **ตาราง 3×3** (เปิดอยู่เป็นค่าเริ่มต้น กดปุ่ม **Grid** เพื่อเปิด/ปิด) เมื่อคุณลาก Element เข้าโซนใด ระบบจะเลือก Anchor ให้ตรงกับโซนนั้นอัตโนมัติ:
 

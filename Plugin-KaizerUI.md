@@ -14,7 +14,7 @@
 
 | Dependency | Status | Notes |
 |---|---|---|
-| **Paper / Purpur / Folia** `1.21+` | ✅ Required | `1.21.9+` needed for 3D Mannequin player models (`models-3d: true`) |
+| **Paper / Purpur / Folia** `1.21+` | Required | `1.21.9+` needed for 3D Mannequin player models (`models-3d: true`) |
 | **PacketEvents** | Recommended | Locks camera so moving the mouse steers the menu cursor (without it, player crosshair aims instead) |
 | **PlaceholderAPI** | Recommended | Resolves `%placeholders%` inside texts, button labels, and actions |
 | **GeyserMC + Floodgate** | Optional | Required if Bedrock players should see GUI Studio menus as custom server forms |
@@ -79,7 +79,7 @@ Aliases: `/kui`, `/kaizerui`
 
 | ปลั๊กอิน | สถานะ | หมายเหตุ |
 |---|---|---|
-| **Paper / Purpur / Folia** `1.21+` | ✅ จำเป็น | ต้องใช้ `1.21.9+` หากต้องการให้ Player Model เป็น **3D Mannequin จริง** (`models-3d: true`) |
+| **Paper / Purpur / Folia** `1.21+` | จำเป็น | ต้องใช้ `1.21.9+` หากต้องการให้ Player Model เป็น **3D Mannequin จริง** (`models-3d: true`) |
 | **PacketEvents** | แนะนำ | ล็อคกล้องเพื่อให้ขยับเมาส์บังคับเคอร์เซอร์ได้ (ถ้าไม่ลง จะใช้เป้าเล็งตรงกลางจอแทน) |
 | **PlaceholderAPI** | แนะนำ | แปลงค่า `%placeholder%` ในข้อความ ปุ่ม และ Action |
 | **GeyserMC + Floodgate** | ตัวเลือก | ลงเมื่อต้องการให้ผู้เล่น Bedrock เปิดเมนูเป็น Server Form สวยๆ ได้ด้วย |

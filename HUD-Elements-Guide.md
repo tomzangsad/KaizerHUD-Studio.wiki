@@ -1,4 +1,4 @@
-# HUD Elements Guide / คู่มือ Element ทั้งหมดของ HUD Studio
+# HUD Elements Guide
 
 [English](#english) · [ภาษาไทย](#ภาษาไทย)
 
@@ -74,7 +74,7 @@ Takes a single bar image and automatically slices it into **16 progressive fill 
 - **Built-in Bar Effects:**
   - **HP:** `Freezing`, `Absorption`, `Health Boost`, `Regeneration`, `Wither`, `Poison`
   - **Food:** `Hunger`, `Saturation`
-- ⚠️ Each built-in **Bar Type** can only be used once per project (duplicates fail export validation). Use `Custom` for additional bars.
+- **Warning:** Each built-in **Bar Type** can only be used once per project (duplicates fail export validation). Use `Custom` for additional bars.
 - **Visibility:** Supports show/hide via PAPI conditions.
 
 ---
@@ -111,7 +111,7 @@ A text slot locked to **`top_right`** with an auto-resizing semi-transparent dar
 | **Animation → From sprite sheet…** | ตัดรูป Sprite sheet ออกเป็นเฟรม (`8` แนวนอน, `8v` แนวตั้ง, `16x4` ตาราง) |
 | **Animation → FPS & Preview** | ตั้งความเร็ว `1–60` FPS, ดูแถบเฟรม และกดเล่น/หยุดตัวอย่างได้ทันที |
 
-- **Export Bedrock (`flip_book`):** สร้างแถบ Sprite แนวนอนและนิยาม `flip_book` ใน `hud_screen.json` ให้อัตโนมัติ ⚠️ ระวังอย่าให้ความกว้างแถบรวมเกิน **`4096 px`** เพราะมือถือบางรุ่นจะโหลดไม่ได้
+- **Export Bedrock (`flip_book`):** สร้างแถบ Sprite แนวนอนและนิยาม `flip_book` ใน `hud_screen.json` ให้อัตโนมัติ (**คำเตือน:** ระวังอย่าให้ความกว้างแถบรวมเกิน **`4096 px`** เพราะมือถือบางรุ่นจะโหลดไม่ได้)
 - **Export Java (BetterHud):** แปลงเป็น `type: sequence` ให้อัตโนมัติ (MythicHUD ใช้เฟรมแรก)
 - **Visibility:** รองรับการซ่อน/แสดงตามเงื่อนไข PAPI
 
@@ -167,7 +167,7 @@ A text slot locked to **`top_right`** with an auto-resizing semi-transparent dar
 - **Bar Effects (สถานะเอฟเฟกต์อัตโนมัติ):**
   - **HP:** `Freezing`, `Absorption`, `Health Boost`, `Regeneration`, `Wither`, `Poison`
   - **Food:** `Hunger`, `Saturation`
-- ⚠️ **Bar Type** พื้นฐานแต่ละชนิดใช้ได้แค่ 1 อันต่อโปรเจกต์ หากซ้ำกันจะ Export ไม่ผ่าน (ถ้าต้องการหลอดเพิ่มให้ใช้ `Custom`)
+- **คำเตือน:** **Bar Type** พื้นฐานแต่ละชนิดใช้ได้แค่ 1 อันต่อโปรเจกต์ หากซ้ำกันจะ Export ไม่ผ่าน (ถ้าต้องการหลอดเพิ่มให้ใช้ `Custom`)
 - **Visibility:** รองรับการซ่อน/แสดงตามเงื่อนไข PAPI
 
 ---
