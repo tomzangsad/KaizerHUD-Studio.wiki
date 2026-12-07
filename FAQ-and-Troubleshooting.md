@@ -7,7 +7,7 @@
 ## English
 
 ### Q1. Why do I need the `KaizerCore` plugin (and `KaizerExtension`)?
-`KaizerCore` (`KaizerCore-1.0.7.jar`, which merges the legacy `KaizerMultiBar` and `KaizerUI` plugins) is the live server bridge for everything exported from KaizerHUD Studio:
+`KaizerCore` (`KaizerCore-1.0.7.jar`) is the unified live server plugin for everything exported from KaizerHUD Studio:
 - **HUD Studio:** Streams live stats, PAPI placeholders, custom bars, and visibility flags via `bossbar` or `title` to Bedrock players without affecting Java players.
 - **GUI Studio:** Renders floating Java `TextDisplay` / `Mannequin` menus and custom Bedrock `SimpleForm` UIs.
 - **J2B + BedrockHex + Display Bridge:** Converts Java `#RRGGBB` Hex gradients and SmallCaps for Bedrock, bridges `TextDisplay` / `ItemDisplay` / `BlockDisplay` holograms (e.g., FancyHolograms) and 3D custom armor (paired with `KaizerExtension-1.0.2.jar` in `plugins/Geyser-Spigot/extensions/`).
@@ -26,7 +26,7 @@ If another HUD plugin sends BossBar packets to Bedrock players, it can overlap o
 ### Q3. Why is the HUD not showing after I export and install?
 1. Make sure **Floodgate** is installed and GeyserMC `config.yml` has `auth-type: floodgate` (both single-server and proxy setups).
 2. **If using a proxy (Velocity / BungeeCord):** install Floodgate on the proxy, set `send-floodgate-data: true`, and copy `key.pem` to every backend server's Floodgate folder.
-3. Verify `bossbar.channel` in `plugins/KaizerCore/hud.yml` (or legacy `plugins/KaizerMultiBar/config.yml`) matches the channel chosen during Export (`bossbar` or `title`).
+3. Verify `bossbar.channel` in `plugins/KaizerCore/hud/hud.yml` matches the channel chosen during Export (`bossbar` or `title`).
 4. Verify with `/papi parse me %player_health%` and check server console logs for any missing PAPI expansion or Floodgate warning.
 
 ---
@@ -93,7 +93,7 @@ Test placeholders anytime with `/papi parse me %placeholder%`.
 ## ภาษาไทย
 
 ### Q1. ทำไมต้องใช้ปลั๊กอิน `KaizerCore` (และ `KaizerExtension`)?
-`KaizerCore` (`KaizerCore-1.0.7.jar` ซึ่งรวม `KaizerMultiBar` และ `KaizerUI` เดิมเข้าด้วยกัน) คือตัวเชื่อมระหว่างไฟล์ที่ Export จาก KaizerHUD Studio กับเซิร์ฟเวอร์จริง:
+`KaizerCore` (`KaizerCore-1.0.7.jar`) คือปลั๊กอินเซิร์ฟเวอร์หลักตัวเดียวที่เชื่อมไฟล์ทั้งหมดจาก KaizerHUD Studio เข้ากับเซิร์ฟเวอร์จริง:
 - **HUD Studio:** ดึงค่า HP, PAPI Placeholder และเงื่อนไขต่างๆ ส่งให้ผู้เล่น Bedrock แบบเรียลไทม์ผ่าน `bossbar` หรือ `title` โดยไม่กระทบผู้เล่น Java
 - **GUI Studio:** แสดงเมนู `TextDisplay` / `Mannequin` ฝั่ง Java และ `SimpleForm` ฝั่ง Bedrock
 - **J2B + BedrockHex + Display Bridge:** แปลงสี Hex `#RRGGBB` และ SmallCaps ให้ผู้เล่น Bedrock รวมถึงเชื่อม Hologram (`TextDisplay`/`ItemDisplay`/`BlockDisplay` เช่น FancyHolograms) และเกราะ 3D (คู่กับ `KaizerExtension-1.0.2.jar` ใน `plugins/Geyser-Spigot/extensions/`)
@@ -112,7 +112,7 @@ Test placeholders anytime with `/papi parse me %placeholder%`.
 ### Q3. ทำไม Export และติดตั้งแล้ว HUD ยังไม่ขึ้นในเกม?
 1. ตรวจว่าติดตั้ง **Floodgate** แล้ว และใน `config.yml` ของ GeyserMC ตั้ง `auth-type: floodgate` เรียบร้อย
 2. **กรณีใช้ Proxy (Velocity / BungeeCord):** ต้องลง Floodgate บน Proxy ด้วย ตั้ง `send-floodgate-data: true` แล้วคัดลอกไฟล์ `key.pem` จากโฟลเดอร์ Floodgate ของ Proxy ไปวางในทุก Backend server
-3. เช็กว่า `bossbar.channel` ใน `plugins/KaizerCore/hud.yml` (หรือรุ่นเก่า `plugins/KaizerMultiBar/config.yml`) ตรงกับที่เลือกตอน Export (`bossbar` หรือ `title`)
+3. เช็กว่า `bossbar.channel` ใน `plugins/KaizerCore/hud/hud.yml` ตรงกับที่เลือกตอน Export (`bossbar` หรือ `title`)
 4. ลองพิมพ์ `/papi parse me %player_health%` เพื่อตรวจว่า PlaceholderAPI ทำงานปกติ และเช็ก Console ว่ามีข้อความแจ้งเตือนอะไรหรือไม่
 
 ---

@@ -6,7 +6,7 @@
 
 ## English
 
-**KaizerCore** (`1.0.7+`) is the single all-in-one server plugin for **KaizerHUD Studio** (Paper / Purpur / Folia `1.21.x–26.x`, Java 21+). It replaces both legacy plugins **KaizerMultiBar** and **KaizerUI**.
+**KaizerCore** (`1.0.7+`) is the single all-in-one server plugin for **KaizerHUD Studio** (Paper / Purpur / Folia `1.21.x–26.x`, Java 21+).
 
 ### Features
 - **HUD Studio & Minimap:** Hidden Title Multi-Bank Bedrock HUD (~2,000 bytes), live Java/Bedrock Minimap (16-direction arrow, Nether cave mode, EssentialsX/CMI/HuskHomes home pins).
@@ -30,7 +30,7 @@
 
 ## ภาษาไทย
 
-**KaizerCore** (`1.0.7+`) คือปลั๊กอินเซิร์ฟเวอร์ครบวงจรตัวเดียวสำหรับ **KaizerHUD Studio** (Paper / Purpur / Folia `1.21.x–26.x`, Java 21+) ใช้แทนทั้ง **KaizerMultiBar** และ **KaizerUI**
+**KaizerCore** (`1.0.7+`) คือปลั๊กอินเซิร์ฟเวอร์ครบวงจรตัวเดียวสำหรับ **KaizerHUD Studio** (Paper / Purpur / Folia `1.21.x–26.x`, Java 21+)
 
 ### ความสามารถหลัก
 - **HUD Studio + มินิแมพ / World Map** ทั้งฝั่ง Java และ Bedrock

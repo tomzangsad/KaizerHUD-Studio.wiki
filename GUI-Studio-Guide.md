@@ -8,7 +8,7 @@
 
 Design interactive **mouse-driven menus** once in **GUI Studio** (switch using the **GUI** tab on the top bar or **File → Switch to GUI Studio**) and export for **both Java and Bedrock**:
 
-- **Java (`KaizerUI` plugin):** Renders the menu in front of the player as `TextDisplay` holograms. With **PacketEvents**, the player's camera is locked so mouse movement moves a custom cursor (left-click presses, sneak exits; without PacketEvents, the crosshair aims at buttons).
+- **Java (`KaizerCore` plugin):** Renders the menu in front of the player as `TextDisplay` holograms. With **PacketEvents**, the player's camera is locked so mouse movement moves a custom cursor (left-click presses, sneak exits; without PacketEvents, the crosshair aims at buttons).
 - **Bedrock (`ui/server_form.json`):** Sends a Geyser/Floodgate `SimpleForm` whose exported `.mcpack` redraws the form with your layout, custom buttons, animations, and 3D paper doll.
 
 ---
@@ -51,10 +51,10 @@ Add one or more actions per button (supports PlaceholderAPI placeholders):
 ### 5. Export (`Ctrl+E`)
 
 Select your Java resource pack host (`ItemsAdder`, `Nexo`, `Oraxen`, or standalone `zip`) and export:
-- `plugins/KaizerUI/menus/<id>.yml` + `plugins/KaizerUI/studio.yml`
-- `plugins/Geyser-Spigot/packs/KaizerUI_<ns>.mcpack`
+- `plugins/KaizerCore/gui/menus/<id>.yml` + `plugins/KaizerCore/gui/studio.yml`
+- `plugins/Geyser-Spigot/packs/<namespace>.mcpack`
 - Java resource pack files placed into the selected plugin structure
-- `README_KaizerUI.txt` with exact copy/reload steps for your server (see [Plugin: KaizerUI](Plugin-KaizerUI)).
+- Install guide with exact copy/reload steps for your server (see [Plugin: KaizerCore](Plugin-KaizerCore)).
 
 ---
 
@@ -62,7 +62,7 @@ Select your Java resource pack host (`ItemsAdder`, `Nexo`, `Oraxen`, or standalo
 
 ออกแบบเมนูแบบใช้เมาส์คลิกครั้งเดียวใน **GUI Studio** (กดสลับตรงแถบ **GUI** ด้านบน หรือเมนู **File → Switch to GUI Studio**) แล้วใช้งานได้ทั้ง **Java และ Bedrock**:
 
-- **ฝั่ง Java (ปลั๊กอิน `KaizerUI`):** แสดงเมนูเป็น `TextDisplay` hologram ลอยหน้าผู้เล่น หากมี **PacketEvents** จะล็อคกล้องแล้วใช้การขยับเมาส์เลื่อนเคอร์เซอร์ (คลิกซ้ายเพื่อกด, กดย่อ/Sneak เพื่อออก — ถ้าไม่มี PacketEvents จะใช้เป้าเล็งตรงกลางจอแทน)
+- **ฝั่ง Java (ปลั๊กอิน `KaizerCore`):** แสดงเมนูเป็น `TextDisplay` hologram ลอยหน้าผู้เล่น หากมี **PacketEvents** จะล็อคกล้องแล้วใช้การขยับเมาส์เลื่อนเคอร์เซอร์ (คลิกซ้ายเพื่อกด, กดย่อ/Sneak เพื่อออก — ถ้าไม่มี PacketEvents จะใช้เป้าเล็งตรงกลางจอแทน)
 - **ฝั่ง Bedrock (`ui/server_form.json`):** ส่งเป็น `SimpleForm` ผ่าน Floodgate/Geyser โดย `.mcpack` ที่ Export จะวาดหน้าฟอร์มใหม่ตาม layout ทำให้ใช้เมาส์และจอสัมผัสได้ตรงกัน
 
 ---
@@ -105,7 +105,7 @@ Select your Java resource pack host (`ItemsAdder`, `Nexo`, `Oraxen`, or standalo
 ### 5. Export (`Ctrl+E`)
 
 เลือกปลายทาง Resource Pack ฝั่ง Java (`ItemsAdder`, `Nexo`, `Oraxen`, หรือ zip แยก) แล้ว Export จะได้:
-- `plugins/KaizerUI/menus/<id>.yml` + `plugins/KaizerUI/studio.yml`
-- `plugins/Geyser-Spigot/packs/KaizerUI_<ns>.mcpack`
+- `plugins/KaizerCore/gui/menus/<id>.yml` + `plugins/KaizerCore/gui/studio.yml`
+- `plugins/Geyser-Spigot/packs/<namespace>.mcpack`
 - ไฟล์ Resource Pack ฝั่ง Java ตามปลั๊กอินที่เลือก
-- ไฟล์ `README_KaizerUI.txt` สรุปขั้นตอนนำไปวางและรีโหลดบนเซิร์ฟเวอร์ (ดูเพิ่มเติมที่ [Plugin: KaizerUI](Plugin-KaizerUI))
+- สรุปขั้นตอนนำไปวางและรีโหลดบนเซิร์ฟเวอร์ (ดูเพิ่มเติมที่ [Plugin: KaizerCore](Plugin-KaizerCore))

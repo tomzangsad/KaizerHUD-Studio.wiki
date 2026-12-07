@@ -8,7 +8,7 @@
 
 ### Overview
 
-**KaizerHUD Studio** is a visual drag-and-drop editor that generates Minecraft Bedrock JSON UI code for custom HUD overlays. It outputs a ready-to-use `.mcpack` resource pack + `KaizerMultiBar` plugin configuration inside `output.zip` (and optionally exports Java HUD configs for BetterHud / MythicHUD).
+**KaizerHUD Studio** is a visual drag-and-drop editor that generates Minecraft Bedrock JSON UI code for custom HUD overlays. It outputs a ready-to-use `.mcpack` resource pack + `KaizerCore` plugin configuration inside `output.zip` (and optionally exports Java HUD configs for BetterHud / MythicHUD).
 
 **What you can do:**
 - Add background images, animated flip-book sprites, scoreboard texts, status bars, player heads, XP labels, and nameplates
@@ -58,7 +58,7 @@ Sets the folder name for textures inside the exported resource pack (default: `c
 
 ### ภาพรวม
 
-**KaizerHUD Studio** คือโปรแกรมออกแบบ HUD แบบลากวาง (Drag & Drop) ที่สร้างโค้ด JSON UI ของ Minecraft Bedrock สำหรับแสดง HUD แบบกำหนดเอง ส่งออกเป็น Resource Pack `.mcpack` + ไฟล์ตั้งค่าปลั๊กอิน `KaizerMultiBar` พร้อมใช้งานใน `output.zip` (และสามารถ Export ไปฝั่ง Java สำหรับ BetterHud / MythicHUD ได้ด้วย)
+**KaizerHUD Studio** คือโปรแกรมออกแบบ HUD แบบลากวาง (Drag & Drop) ที่สร้างโค้ด JSON UI ของ Minecraft Bedrock สำหรับแสดง HUD แบบกำหนดเอง ส่งออกเป็น Resource Pack `.mcpack` + ไฟล์ตั้งค่าปลั๊กอิน `KaizerCore` พร้อมใช้งานใน `output.zip` (และสามารถ Export ไปฝั่ง Java สำหรับ BetterHud / MythicHUD ได้ด้วย)
 
 **สิ่งที่คุณทำได้:**
 - เพิ่มรูปภาพพื้นหลัง, รูปเคลื่อนไหว (`flip_book`), ข้อความ Scoreboard, แถบสถานะ (Bar), หัวผู้เล่น 3D, ป้ายเลเวล XP และ Nameplate

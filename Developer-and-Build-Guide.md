@@ -26,8 +26,6 @@ cd KaizerHUD-Studio
 | `plugins/KaizerExtension/` | **GeyserMC Extension (`v1.0.2`)** registering custom entities (`kaizer:item_display`, `kaizer:armor_rig`, `kaizer:bb`, `kaizer:mode`) and syncing custom item/block/display properties to Bedrock clients |
 | `docs/` | Technical architecture & specification documents |
 
-> **Legacy plugins:** `KaizerMultiBar` and `KaizerUI` have been merged into **`KaizerCore`** (`plugins/KaizerCore/`).
-
 ### 3. Desktop App (Rust / Tauri)
 
 **Prerequisites:**
@@ -93,8 +91,6 @@ cd KaizerHUD-Studio
 | `plugins/KaizerCore/` | **ปลั๊กอินรวมตัวหลักสำหรับ Paper / Purpur / Folia `1.21.x–26.x` (`v1.0.7`)** รวมระบบ HUD, GUI Studio, BedrockHex RGB, Display/Hologram Bridge (`TextDisplay`/`ItemDisplay`/`BlockDisplay`), Custom Armor Bridge, Minimap และ Live Sync |
 | `plugins/KaizerExtension/` | **GeyserMC Extension (`v1.0.2`)** ลงทะเบียน Custom Entity (`kaizer:item_display`, `kaizer:armor_rig`) และซิงก์ Property (`kaizer:bb`, `kaizer:mode`) ให้ผู้เล่น Bedrock |
 | `docs/` | เอกสารสเปกเทคนิคทั้งหมด |
-
-> **ปลั๊กอินรุ่นเก่า:** `KaizerMultiBar` และ `KaizerUI` ถูกรวมเข้าเป็นปลั๊กอินเดียวคือ **`KaizerCore`** (`plugins/KaizerCore/`) แล้ว
 
 ### 3. ฝั่ง Desktop App (Rust / Tauri)
 

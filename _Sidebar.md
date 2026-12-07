@@ -18,8 +18,6 @@
 ### Server Plugins
 - [KaizerCore (All-in-One Plugin)](Plugin-KaizerCore)
 - [KaizerExtension (Geyser 2.12+)](Plugin-KaizerExtension)
-- [KaizerMultiBar (Legacy)](Plugin-KaizerMultiBar)
-- [KaizerUI (Legacy)](Plugin-KaizerUI)
 
 ### Help & Developers
 - [FAQ & Troubleshooting](FAQ-and-Troubleshooting)

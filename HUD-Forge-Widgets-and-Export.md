@@ -44,10 +44,10 @@ Click **Export (`Ctrl+E`)** to validate your project and generate `output.zip`:
 | File Inside `output.zip` | Where to Install |
 |---|---|
 | `GeyserMC/packs/<namespace>.mcpack` | Geyser `packs/` folder on your server or proxy |
-| `plugins/KaizerMultiBar/config.yml` | `plugins/KaizerMultiBar/` folder on your Paper/Purpur/Folia server |
+| `plugins/KaizerCore/hud/hud.yml` | `plugins/KaizerCore/hud/` folder on your Paper/Purpur/Folia server |
 
 #### Bedrock Data Channel (`bossbar` vs `title`)
-Inside the Export window, select how `KaizerMultiBar` sends live data to Bedrock clients (`config.yml` is written automatically to match):
+Inside the Export window, select how `KaizerCore` sends live data to Bedrock clients (`hud.yml` is written automatically to match):
 
 | Channel | How It Works | Best For |
 |---|---|---|
@@ -101,7 +101,7 @@ Tick **Also export Java HUD config** in the Export dialog to export a matching *
 | ไฟล์ใน `output.zip` | นำไปวางที่ไหน |
 |---|---|
 | `GeyserMC/packs/<namespace>.mcpack` | โฟลเดอร์ `packs/` ของ Geyser บนเซิร์ฟเวอร์หรือ Proxy |
-| `plugins/KaizerMultiBar/config.yml` | โฟลเดอร์ `plugins/KaizerMultiBar/` บน Paper / Purpur / Folia |
+| `plugins/KaizerCore/hud/hud.yml` | โฟลเดอร์ `plugins/KaizerCore/hud/` บน Paper / Purpur / Folia |
 
 #### ช่องทางส่งข้อมูล Bedrock (`bossbar` vs `title`)
 ในหน้าต่าง Export สามารถเลือกช่องทางส่งข้อมูลได้ (ระบบเขียนค่าลง `config.yml` ให้ตรงกันอัตโนมัติ):
