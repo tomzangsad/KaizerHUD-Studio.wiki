@@ -1,4 +1,7 @@
-# Plugin: KaizerMultiBar (`2.1.0`)
+# Plugin: KaizerMultiBar (`2.1.0` — Legacy)
+
+> **Superseded by [`KaizerCore`](Plugin-KaizerCore):** Starting with KaizerHUD Studio `v1.1.x`, `KaizerMultiBar` and `KaizerUI` have been merged into a single unified plugin (**[`Plugin: KaizerCore`](Plugin-KaizerCore)**) that adds BedrockHex RGB + Underline/Strikethrough, Display/Hologram Bridge, Custom Armor Bridge, Minimap, and Live Sync. New deployments should install **`KaizerCore`** instead; this page is kept for legacy servers still running `KaizerMultiBar-2.1.0.jar`.  
+> **รวมเข้ากับ [`KaizerCore`](Plugin-KaizerCore) แล้ว:** ตั้งแต่ KaizerHUD Studio `v1.1.x` เป็นต้นมา `KaizerMultiBar` และ `KaizerUI` ถูกรวมเป็นปลั๊กอินเดียวคือ **[`Plugin: KaizerCore`](Plugin-KaizerCore)** แนะนำให้เซิร์ฟเวอร์ใหม่ใช้ **`KaizerCore`** แทน (หน้านี้เก็บไว้สำหรับอ้างอิงรุ่นเก่าเท่านั้น)
 
 [English](#english) · [ภาษาไทย](#ภาษาไทย)
 

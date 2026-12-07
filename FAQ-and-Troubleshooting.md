@@ -6,26 +6,27 @@
 
 ## English
 
-### Q1. Why do I need the `KaizerMultiBar` plugin?
-`KaizerMultiBar` is the bridge between your exported Bedrock `.mcpack` and the live server:
-- The `.mcpack` contains textures and JSON UI layout, while `KaizerMultiBar` sends live stats, PAPI placeholders, and visibility flags via the selected channel (`bossbar` or `title`).
-- It targets Bedrock players automatically via Floodgate/Geyser without affecting Java players.
+### Q1. Why do I need the `KaizerCore` plugin (and `KaizerExtension`)?
+`KaizerCore` (`KaizerCore-1.0.7.jar`, which merges the legacy `KaizerMultiBar` and `KaizerUI` plugins) is the live server bridge for everything exported from KaizerHUD Studio:
+- **HUD Studio:** Streams live stats, PAPI placeholders, custom bars, and visibility flags via `bossbar` or `title` to Bedrock players without affecting Java players.
+- **GUI Studio:** Renders floating Java `TextDisplay` / `Mannequin` menus and custom Bedrock `SimpleForm` UIs.
+- **J2B + BedrockHex + Display Bridge:** Converts Java `#RRGGBB` Hex gradients, SmallCaps, and `<underlined>` / `<strikethrough>` text for Bedrock, bridges `TextDisplay` / `ItemDisplay` / `BlockDisplay` holograms (e.g., FancyHolograms) and 3D custom armor (paired with `KaizerExtension-1.0.2.jar` in `plugins/Geyser-Spigot/extensions/`).
 
 ---
 
 ### Q2. I use BetterHUD / MythicHUD / HappyHUD / CustomNameplates — what should I do?
-If another HUD plugin sends BossBar packets to Bedrock players, it can overlap or flicker with `KaizerMultiBar`. **Disable Bedrock/Geyser output** on the Java HUD plugin:
+If another HUD plugin sends BossBar packets to Bedrock players, it can overlap or flicker with `KaizerCore`'s HUD stream. **Disable Bedrock/Geyser output** on the Java HUD plugin:
 - **BetterHUD (`config.yml`):** `disable-to-bedrock-player: true`
 - **MythicHUD (`config.yml`):** `disable-geyser-players: true`
 - **HappyHUD:** Exclude Bedrock players via permission conditions.
-- **CustomNameplates (`CustomNameplates/configs/bossbar.yml`):** Add `floodgate: false` under each bossbar's `conditions` block (see [Plugin: KaizerMultiBar](Plugin-KaizerMultiBar)).
+- **CustomNameplates (`CustomNameplates/configs/bossbar.yml`):** Add `floodgate: false` under each bossbar's `conditions` block (see [Plugin: KaizerCore](Plugin-KaizerCore)).
 
 ---
 
 ### Q3. Why is the HUD not showing after I export and install?
 1. Make sure **Floodgate** is installed and GeyserMC `config.yml` has `auth-type: floodgate` (both single-server and proxy setups).
 2. **If using a proxy (Velocity / BungeeCord):** install Floodgate on the proxy, set `send-floodgate-data: true`, and copy `key.pem` to every backend server's Floodgate folder.
-3. Verify `bossbar.channel` in `plugins/KaizerMultiBar/config.yml` matches the channel chosen during Export (`bossbar` or `title`).
+3. Verify `bossbar.channel` in `plugins/KaizerCore/hud.yml` (or legacy `plugins/KaizerMultiBar/config.yml`) matches the channel chosen during Export (`bossbar` or `title`).
 4. Verify with `/papi parse me %player_health%` and check server console logs for any missing PAPI expansion or Floodgate warning.
 
 ---
@@ -44,14 +45,14 @@ If another HUD plugin sends BossBar packets to Bedrock players, it can overlap o
 
 ---
 
-### Q6. Does `KaizerMultiBar` affect Java Edition players?
-**No.** It targets only Bedrock players detected via Floodgate/Geyser (unless you explicitly grant `kaizermultibar.show`). Java players see no extra bossbars, titles, or resource packs.
+### Q6. Does `KaizerCore` affect Java Edition players?
+**No.** HUD streaming, BedrockHex conversion, and Display/Armor bridges target only Bedrock players detected via Floodgate/Geyser (unless you explicitly grant `kaizermultibar.show`). Java players see no extra bossbars, titles, or Bedrock packs.
 
 ---
 
 ### Q7. How do I update my HUD after editing?
 1. Re-export `output.zip` (`Ctrl+E`).
-2. Replace `GeyserMC/packs/<namespace>.mcpack` and `plugins/KaizerMultiBar/config.yml`.
+2. Replace `GeyserMC/packs/<namespace>.mcpack` and `plugins/KaizerCore/hud.yml` (plus `bedrockhex.json` if re-exporting J2B).
 3. **Restart the server** (do not rely on `/reload`).
 4. Ask Bedrock players to clear cached packs if they still see the old layout.
 
@@ -80,7 +81,7 @@ Test placeholders anytime with `/papi parse me %placeholder%`.
 ---
 
 ### Q10. Is KaizerHUD Studio free and open source?
-**Yes — 100% free and open source under GPL-3.0.** Every feature in HUD Studio, GUI Studio, `KaizerMultiBar`, and `KaizerUI` is unlocked for everyone (Live Code View, clean Readable `.mcpack`, Live Folder Sync, Java HUD Import/Export) with no license keys, accounts, or subscriptions.
+**Yes — 100% free and open source under GPL-3.0.** Every feature in HUD Studio, GUI Studio, J2B Pack Converter, `KaizerCore`, and `KaizerExtension` is unlocked for everyone (Live Code View, clean Readable `.mcpack`, Live Folder Sync, Java HUD Import/Export, BedrockHex RGB) with no license keys, accounts, or subscriptions.
 
 ---
 
@@ -91,10 +92,11 @@ Test placeholders anytime with `/papi parse me %placeholder%`.
 
 ## ภาษาไทย
 
-### Q1. ทำไมต้องใช้ปลั๊กอิน `KaizerMultiBar`?
-`KaizerMultiBar` คือตัวเชื่อมระหว่าง `.mcpack` กับข้อมูลจริงบนเซิร์ฟเวอร์:
-- ไฟล์ `.mcpack` เก็บแค่หน้าตาและภาพ แต่ `KaizerMultiBar` เป็นตัวดึงค่า HP, PAPI Placeholder และเงื่อนไขต่างๆ ส่งให้ผู้เล่น Bedrock แบบเรียลไทม์ผ่านช่องทาง `bossbar` หรือ `title`
-- ตรวจจับเฉพาะผู้เล่น Bedrock ผ่าน Floodgate/Geyser จึงไม่กระทบผู้เล่นฝั่ง Java เลย
+### Q1. ทำไมต้องใช้ปลั๊กอิน `KaizerCore` (และ `KaizerExtension`)?
+`KaizerCore` (`KaizerCore-1.0.7.jar` ซึ่งรวม `KaizerMultiBar` และ `KaizerUI` เดิมเข้าด้วยกัน) คือตัวเชื่อมระหว่างไฟล์ที่ Export จาก KaizerHUD Studio กับเซิร์ฟเวอร์จริง:
+- **HUD Studio:** ดึงค่า HP, PAPI Placeholder และเงื่อนไขต่างๆ ส่งให้ผู้เล่น Bedrock แบบเรียลไทม์ผ่าน `bossbar` หรือ `title` โดยไม่กระทบผู้เล่น Java
+- **GUI Studio:** แสดงเมนู `TextDisplay` / `Mannequin` ฝั่ง Java และ `SimpleForm` ฝั่ง Bedrock
+- **J2B + BedrockHex + Display Bridge:** แปลงสี Hex `#RRGGBB`, SmallCaps และขีดเส้นใต้/ขีดกลางให้ผู้เล่น Bedrock รวมถึงเชื่อม Hologram (`TextDisplay`/`ItemDisplay`/`BlockDisplay` เช่น FancyHolograms) และเกราะ 3D (คู่กับ `KaizerExtension-1.0.2.jar` ใน `plugins/Geyser-Spigot/extensions/`)
 
 ---
 
@@ -103,14 +105,14 @@ Test placeholders anytime with `/papi parse me %placeholder%`.
 - **BetterHUD (`config.yml`):** ตั้ง `disable-to-bedrock-player: true`
 - **MythicHUD (`config.yml`):** ตั้ง `disable-geyser-players: true`
 - **HappyHUD:** ใช้ Permission กันไม่ให้แสดงกับผู้เล่น Bedrock
-- **CustomNameplates (`CustomNameplates/configs/bossbar.yml`):** เพิ่ม `floodgate: false` ใน `conditions` (ดูตัวอย่างเต็มในหน้า [Plugin: KaizerMultiBar](Plugin-KaizerMultiBar))
+- **CustomNameplates (`CustomNameplates/configs/bossbar.yml`):** เพิ่ม `floodgate: false` ใน `conditions` (ดูตัวอย่างเต็มในหน้า [Plugin: KaizerCore](Plugin-KaizerCore))
 
 ---
 
 ### Q3. ทำไม Export และติดตั้งแล้ว HUD ยังไม่ขึ้นในเกม?
 1. ตรวจว่าติดตั้ง **Floodgate** แล้ว และใน `config.yml` ของ GeyserMC ตั้ง `auth-type: floodgate` เรียบร้อย
 2. **กรณีใช้ Proxy (Velocity / BungeeCord):** ต้องลง Floodgate บน Proxy ด้วย ตั้ง `send-floodgate-data: true` แล้วคัดลอกไฟล์ `key.pem` จากโฟลเดอร์ Floodgate ของ Proxy ไปวางในทุก Backend server
-3. เช็กว่า `bossbar.channel` ใน `plugins/KaizerMultiBar/config.yml` ตรงกับที่เลือกตอน Export (`bossbar` หรือ `title`)
+3. เช็กว่า `bossbar.channel` ใน `plugins/KaizerCore/hud.yml` (หรือรุ่นเก่า `plugins/KaizerMultiBar/config.yml`) ตรงกับที่เลือกตอน Export (`bossbar` หรือ `title`)
 4. ลองพิมพ์ `/papi parse me %player_health%` เพื่อตรวจว่า PlaceholderAPI ทำงานปกติ และเช็ก Console ว่ามีข้อความแจ้งเตือนอะไรหรือไม่
 
 ---
@@ -130,13 +132,13 @@ Test placeholders anytime with `/papi parse me %placeholder%`.
 ---
 
 ### Q6. ปลั๊กอินนี้กระทบผู้เล่น Java Edition ไหม?
-**ไม่กระทบครับ** `KaizerMultiBar` ส่งข้อมูลให้เฉพาะผู้เล่น Bedrock เท่านั้น (ยกเว้นกรณีแอดมินแจกสิทธิ์ `kaizermultibar.show` เอง)
+**ไม่กระทบครับ** ระบบ HUD, BedrockHex และ Display/Armor Bridge ใน `KaizerCore` ส่งให้เฉพาะผู้เล่น Bedrock เท่านั้น (ยกเว้นกรณีแอดมินแจกสิทธิ์ `kaizermultibar.show` เอง)
 
 ---
 
 ### Q7. แก้ไข HUD แล้วอัปเดตยังไง?
 1. กด Export (`Ctrl+E`) เอา `output.zip` ใหม่
-2. นำ `GeyserMC/packs/<namespace>.mcpack` และ `plugins/KaizerMultiBar/config.yml` ไปวางทับของเดิม
+2. นำ `GeyserMC/packs/<namespace>.mcpack` และ `plugins/KaizerCore/hud.yml` (รวมถึง `bedrockhex.json` หากอัปเดต J2B) ไปวางทับของเดิม
 3. **รีสตาร์ทเซิร์ฟเวอร์ใหม่ทั้งหมด**
 4. แจ้งผู้เล่น Bedrock ให้ล้าง Cached Data หากยังเห็น HUD เก่าค้างอยู่
 
@@ -165,7 +167,7 @@ Test placeholders anytime with `/papi parse me %placeholder%`.
 ---
 
 ### Q10. KaizerHUD Studio ฟรีและ Open Source จริงไหม?
-**ใช่ครับ — ฟรี 100% และเปิดเป็น Open Source ภายใต้สัญญาอนุญาต GPL-3.0** ทุกฟีเจอร์ใน HUD Studio, GUI Studio, `KaizerMultiBar` และ `KaizerUI` เปิดให้ใช้ครบทั้งหมด (รวม Live Code View, Export `.mcpack` แบบ Readable, Live Folder Sync และ Java HUD Import/Export) ไม่มีคีย์ ไม่มีบัญชี และไม่มีค่าใช้จ่ายรายเดือน
+**ใช่ครับ — ฟรี 100% และเปิดเป็น Open Source ภายใต้สัญญาอนุญาต GPL-3.0** ทุกฟีเจอร์ใน HUD Studio, GUI Studio, J2B Pack Converter, `KaizerCore` และ `KaizerExtension` เปิดให้ใช้ครบทั้งหมด (รวม Live Code View, Export `.mcpack` แบบ Readable, Live Folder Sync, Java HUD Import/Export และ BedrockHex RGB) ไม่มีคีย์ ไม่มีบัญชี และไม่มีค่าใช้จ่ายรายเดือน
 
 ---
 

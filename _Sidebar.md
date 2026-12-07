@@ -12,9 +12,14 @@
 ### GUI Studio
 - [GUI Studio Guide](GUI-Studio-Guide)
 
+### J2B Pack Converter
+- [J2B Pack Converter](J2B-Pack-Converter)
+
 ### Server Plugins
-- [KaizerMultiBar (HUD Plugin)](Plugin-KaizerMultiBar)
-- [KaizerUI (GUI Plugin)](Plugin-KaizerUI)
+- [KaizerCore (All-in-One Plugin)](Plugin-KaizerCore)
+- [KaizerExtension (Geyser 2.12+)](Plugin-KaizerExtension)
+- [KaizerMultiBar (Legacy)](Plugin-KaizerMultiBar)
+- [KaizerUI (Legacy)](Plugin-KaizerUI)
 
 ### Help & Developers
 - [FAQ & Troubleshooting](FAQ-and-Troubleshooting)
@@ -23,7 +28,7 @@
 ---
 
 ### Links
-- [Latest Release (`v1.0.1`)](https://github.com/tomzangsad/KaizerHUD-Studio/releases/latest)
+- [Latest Release](https://github.com/tomzangsad/KaizerHUD-Studio/releases/latest)
 - [Report Issue](https://github.com/tomzangsad/KaizerHUD-Studio/issues/new/choose)
 - [Discussions](https://github.com/tomzangsad/KaizerHUD-Studio/discussions)
 - [Discord Community](https://discord.gg/rNGH2SpNs5)
