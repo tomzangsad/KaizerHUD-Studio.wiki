@@ -11,7 +11,7 @@
 ### Features
 - **HUD Studio & Minimap:** Hidden Title Multi-Bank Bedrock HUD (~2,000 bytes), live Java/Bedrock Minimap (16-direction arrow, Nether cave mode, EssentialsX/CMI/HuskHomes home pins).
 - **GUI Studio & KaizerLive Sync:** Mouse-cursor Java menus (`TextDisplay`), Bedrock server forms, World Map with pan/zoom, cooldowns/limits, and `/kcore link` live push/pull.
-- **BedrockHex V2 (`bedrock.hex`):** Loads `bedrockhex.json` for OKLab RGB gradients + native Bedrock `<underlined>` & `<strikethrough>` rendering across Chat, Scoreboard, Tab, Actionbar, Titles, Bossbar, Items/Lore, GUI Titles, NPCs, and Holograms.
+- **BedrockHex V2 (`bedrock.hex`):** Loads `bedrockhex.json` for OKLab RGB gradients across Chat, Scoreboard, Tab, Actionbar, Titles, Bossbar, Items/Lore, GUI Titles, NPCs, and Holograms.
 - **Universal Display & FancyHolograms Bridge (`bedrock.display-bridge`):**
   - `BedrockDisplayBridge`: renders `ITEM_DISPLAY` (CraftEngine/IA/Nexo furniture, 3D spinning `type: item` elements, vanilla items/tools) and `BLOCK_DISPLAY` (via Paper runtime `Block.stateById`) on `kaizer:item_display` with 60fps MoLang billboards.
   - `BedrockTextDisplayBridge`: adds pixel-accurate **`LEFT` / `RIGHT` alignment** and smooth **`VERTICAL` / `HORIZONTAL` single-axis billboard tracking** to Geyser 2.12+'s `TEXT_DISPLAY` renderer.
@@ -35,7 +35,7 @@
 ### ความสามารถหลัก
 - **HUD Studio + มินิแมพ / World Map** ทั้งฝั่ง Java และ Bedrock
 - **GUI Studio + KaizerLive Sync** (`/kcore link`)
-- **BedrockHex V2:** ไล่สี RGB OKLab + ขีดเส้นใต้/ขีดฆ่าบน Bedrock ครบทุกช่องทางข้อความ
+- **BedrockHex V2:** ไล่สี RGB OKLab บน Bedrock ครบทุกช่องทางข้อความ
 - **Universal Display & FancyHolograms Bridge:** รองรับครบ `TEXT_DISPLAY` (จัดแนวซ้าย/ขวาตรงขอบ + หมุน `VERTICAL`/`HORIZONTAL`), `BLOCK_DISPLAY`, `ITEM_DISPLAY`, เฟอร์นิเจอร์ CraftEngine/IA/Nexo และลูกโลกหมุน 3D
 - **ModelEngine 4 แบบ 1 Entity**, **Custom 2D/3D Elytra**, **MoreRows ในตัว**, และ **แก้สามง่ามลอย 3D**
 

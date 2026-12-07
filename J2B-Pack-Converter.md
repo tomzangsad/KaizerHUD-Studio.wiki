@@ -11,9 +11,9 @@
 ### Key Features
 
 - **1-Step Auto Convert & 3D WebGL Icons:** Drop any `.zip` or plugin folder to run **Scan → Convert → Render 3D Icons** automatically.
-- **Built-in BedrockHex V2 (OKLab RGB + Native Underline & Strikethrough):**
+- **Built-in BedrockHex V2 (OKLab RGB):**
   - Automatically avoids occupied `font/glyph_XX.png` pages, Emoji PUA (`E0–F8`), Thai (`0E`), CJK/Hangul, and RTL blocks.
-  - Native `128×128` proportional font sheets (fixes Bedrock `MCPE-184059` windowed RGB split, 4× less VRAM) with **64 Core ASCII bases (~1,344+ shades)**, **34 Small Caps bases**, **12–16 Symbol bases**, and **native white Underlined & Strikethrough ASCII glyph sets** (`<underlined>` / `§n`, `<strikethrough>` / `§m` tinted with all 26 Bedrock colors).
+  - Native `128×128` proportional font sheets (fixes Bedrock `MCPE-184059` windowed RGB split, 4× less VRAM) with **64+ Core ASCII bases (~1,344–1,466 shades)**, **34 Small Caps bases** (excluding Hangul Jamo Fullwidth & Myanmar shaping ranges), and **12–16 Symbol bases**.
   - Exports `plugins/KaizerCore/bedrockhex.json` automatically.
 - **Native 1-Entity ModelEngine 4 Compiler (`.bbmodel`):** Compiles `.bbmodel` into single native Bedrock `kaizer_meg:*` entities (1 stitched atlas, Catmull-Rom baking, `partvis`, RenderDragon red hurt flash) — cutting mob/VFX entity count 30–45×.
 - **Custom Elytra System (2D Static, 2D Animated & 3D Animated + Chest-Slot UI):** Full wing rendering on `minecraft:player` with zero vanilla gray Elytra overlap and 100% native Bedrock gliding.
@@ -37,7 +37,7 @@
 
 ### ฟีเจอร์หลัก
 - **อัปโหลดแล้วแปลง + เรนเดอร์ไอคอน 3D อัตโนมัติในขั้นตอนเดียว**
-- **BedrockHex V2 ในตัว (OKLab RGB + ขีดเส้นใต้/ขีดฆ่า):** สแกนข้ามหน้าฟอนต์เดิมและอีโมจิอัตโนมัติ เจนแผ่น `128×128` แก้สีแตกตอนย่อหน้าต่าง (`MCPE-184059`) พร้อมชุดสี Core ASCII 64 สีฐาน, Small Caps 34 สีฐาน (ตัดหน้าเต็มความกว้าง Hangul/Myanmar ออกแล้ว), สัญลักษณ์ 12–16 สีฐาน และชุดอักษร **ขีดเส้นใต้ (`<underlined>`) + ขีดฆ่า (`<strikethrough>`)** พร้อมส่งออก `bedrockhex.json`
+- **BedrockHex V2 ในตัว (OKLab RGB):** สแกนข้ามหน้าฟอนต์เดิมและอีโมจิอัตโนมัติ เจนแผ่น `128×128` แก้สีแตกตอนย่อหน้าต่าง (`MCPE-184059`) พร้อมชุดสี Core ASCII 64+ สีฐาน (~1,466 เฉด), Small Caps 34 สีฐาน (ตัดหน้าเต็มความกว้าง Hangul/Myanmar ออกแล้ว) และสัญลักษณ์ 12–16 สีฐาน พร้อมส่งออก `bedrockhex.json`
 - **ModelEngine 4 แบบ 1 Entity ต่อตัว (`.bbmodel`):** ลดอาการแลค 30–45 เท่า พร้อมแอนิเมชันครบทุกกระดูก, `partvis` และเอฟเฟกต์ตีตัวแดง
 - **Custom Elytra (2D นิ่ง / 2D อนิเมชัน / 3D อนิเมชัน + ไอคอนช่องเสื้อเกราะ):** ไม่ซ้อนปีกเทา Vanilla และร่อนแบบ Bedrock แท้ 100%
 - **หอก 2D คัสตอมแบบ Pure-RP (ไม่ต้องใช้ Extension):** ครบทั้งท่าถือ คลิกซ้ายแทง และคลิกขวาชาร์จหมุน

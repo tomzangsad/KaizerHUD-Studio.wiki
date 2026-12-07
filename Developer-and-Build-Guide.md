@@ -22,7 +22,7 @@ cd KaizerHUD-Studio
 |---|---|
 | `src-tauri/` | Rust / Tauri desktop backend (`codegen.rs`, `overrides.rs`, `export.rs`, `javahud.rs`, `javaexport.rs`, `guistudio.rs`, `minimap.rs`, `live_sync.rs`, `storage.rs`, and `src-tauri/src/j2b/` for the offline Java-to-Bedrock Pack Converter & BedrockHex font generator) |
 | `ui/` | Desktop editor frontend (Vanilla HTML, CSS, JavaScript — HUD Studio `index.html`, GUI Studio `gui.html`, J2B Pack Converter `j2b.html`, Wiki `wiki.html`) |
-| `plugins/KaizerCore/` | **Unified Paper / Purpur / Folia `1.21.x–26.x` plugin (`v1.0.7`)** combining HUD streaming, GUI Studio menus, BedrockHex RGB + Underline/Strikethrough font engine, Display/Hologram Bridge (`TextDisplay`, `ItemDisplay`, `BlockDisplay`), Custom Armor Bridge, Minimap, and Live Sync |
+| `plugins/KaizerCore/` | **Unified Paper / Purpur / Folia `1.21.x–26.x` plugin (`v1.0.7`)** combining HUD streaming, GUI Studio menus, BedrockHex RGB font engine, Display/Hologram Bridge (`TextDisplay`, `ItemDisplay`, `BlockDisplay`), Custom Armor Bridge, Minimap, and Live Sync |
 | `plugins/KaizerExtension/` | **GeyserMC Extension (`v1.0.2`)** registering custom entities (`kaizer:item_display`, `kaizer:armor_rig`, `kaizer:bb`, `kaizer:mode`) and syncing custom item/block/display properties to Bedrock clients |
 | `docs/` | Technical architecture & specification documents |
 
@@ -90,7 +90,7 @@ cd KaizerHUD-Studio
 |---|---|
 | `src-tauri/` | หลังบ้านฝั่ง Desktop (Rust / Tauri — Gen JSON UI, Export `.mcpack`, GUI Studio, Java HUD Import/Export, Minimap, Live Sync และโมดูล `j2b/` สำหรับแปลง Java Resource Pack → Bedrock + เจนฟอนต์ BedrockHex) |
 | `ui/` | หน้าจอ Editor ทั้งหมด (HTML / CSS / Vanilla JS — HUD Studio `index.html`, GUI Studio `gui.html`, J2B Pack Converter `j2b.html` และ Wiki `wiki.html`) |
-| `plugins/KaizerCore/` | **ปลั๊กอินรวมตัวหลักสำหรับ Paper / Purpur / Folia `1.21.x–26.x` (`v1.0.7`)** รวมระบบ HUD, GUI Studio, BedrockHex RGB + เส้นใต้/ขีดกลาง, Display/Hologram Bridge (`TextDisplay`/`ItemDisplay`/`BlockDisplay`), Custom Armor Bridge, Minimap และ Live Sync |
+| `plugins/KaizerCore/` | **ปลั๊กอินรวมตัวหลักสำหรับ Paper / Purpur / Folia `1.21.x–26.x` (`v1.0.7`)** รวมระบบ HUD, GUI Studio, BedrockHex RGB, Display/Hologram Bridge (`TextDisplay`/`ItemDisplay`/`BlockDisplay`), Custom Armor Bridge, Minimap และ Live Sync |
 | `plugins/KaizerExtension/` | **GeyserMC Extension (`v1.0.2`)** ลงทะเบียน Custom Entity (`kaizer:item_display`, `kaizer:armor_rig`) และซิงก์ Property (`kaizer:bb`, `kaizer:mode`) ให้ผู้เล่น Bedrock |
 | `docs/` | เอกสารสเปกเทคนิคทั้งหมด |
 
