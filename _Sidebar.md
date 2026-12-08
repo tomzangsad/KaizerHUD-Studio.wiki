@@ -18,6 +18,9 @@
 ### J2B Pack Converter
 - [J2B Pack Converter](J2B-Pack-Converter)
 
+### AI Assistants
+- [MCP & AI Assistants](MCP-AI-Assistants)
+
 ### Server Plugins
 - [KaizerCore (All-in-One Plugin)](Plugin-KaizerCore)
 - [KaizerExtension (Geyser 2.12+)](Plugin-KaizerExtension)

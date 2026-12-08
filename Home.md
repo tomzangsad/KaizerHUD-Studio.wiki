@@ -2,85 +2,93 @@
 
 [English](#english) · [ภาษาไทย](#ภาษาไทย)
 
-> **100% Free & Open Source (GPL-3.0)** — Visual **HUD Studio**, **GUI Studio**, **Dialogue Studio**, and **J2B Java-to-Bedrock Pack Converter** for **Minecraft Bedrock Edition** (via GeyserMC) and **Minecraft Java Edition**, including companion plugins **KaizerCore** and **KaizerExtension**.  
-> **ใช้งานฟรี 100% (Open Source GPL-3.0)** — โปรแกรม **HUD Studio**, **GUI Studio**, **Dialogue Studio** และ **J2B แปลงแพ็ก Java → Bedrock** พร้อมปลั๊กอินเซิร์ฟเวอร์ **KaizerCore** และ **KaizerExtension**
+> **100% Free & Open Source (GPL-3.0)** — one visual studio for **Minecraft Java & Bedrock** (via GeyserMC): **HUD Studio**, **GUI Studio**, **Dialogue Studio** and **J2B Pack Converter**, plus the server plugins **KaizerCore** and **KaizerExtension**.
+> **ใช้งานฟรี 100% (GPL-3.0)** — โปรแกรมเดียวครบสำหรับ **Minecraft Java & Bedrock** (ผ่าน GeyserMC): **HUD Studio**, **GUI Studio**, **Dialogue Studio** และ **J2B Pack Converter** พร้อมปลั๊กอินเซิร์ฟเวอร์ **KaizerCore** และ **KaizerExtension**
 
 ---
 
 ## English
 
-### Who Are You? — Pick Your Starting Point
+### Start Here
 
-| Role | Start Here | What You'll Learn |
-|---|---|---|
-| **Server Owner / Designer** *(No coding needed)* | [Installation & Quick Start](Installation-and-Quick-Start) | Download Installer or Portable `.exe`, design HUDs/GUIs, convert Java packs via J2B, and install on your server |
-| **HUD Studio User** | [Overview & Interface](HUD-Studio-Overview-and-Interface) | Every panel, element, grid anchor, PAPI condition, animation, Minimap, HUD Forge, and export |
-| **GUI Studio User** | [GUI Studio Guide](GUI-Studio-Guide) | Build interactive cursor menus for Java (`TextDisplay`) and Bedrock (`SimpleForm`), plus World Map & KaizerLive Sync |
-| **Dialogue Studio User** | [Dialogue Studio Guide](Dialogue-Studio) | Branching NPC conversations with choices, conditions & actions — 6 procedural themes, works on Java & Bedrock |
-| **J2B Pack Converter User** | [J2B Pack Converter](J2B-Pack-Converter) | Convert ItemsAdder / Nexo / Oraxen / CraftEngine / ModelEngine 4 packs with BedrockHex, Custom 2D/3D Elytra, Spears & Furniture |
-| **Server Admin (Plugins)** | [Plugin: KaizerCore](Plugin-KaizerCore) · [Plugin: KaizerExtension](Plugin-KaizerExtension) | Install `.jar` files, configure HUD/GUI/Minimap/BedrockHex/Display & Hologram Bridges, commands, and permissions |
-| **Developer / Contributor** | [Developer & Build Guide](Developer-and-Build-Guide) | Fork, clone, dev server, unit tests, and build `.exe` / installer / `.jar` |
+| I want to… | Go to |
+|---|---|
+| Install and make my first HUD/menu in 10 minutes | [Installation & Quick Start](Installation-and-Quick-Start) |
+| Design a HUD (health bars, text, minimap, animations) | [HUD Studio Guide](HUD-Studio-Overview-and-Interface) |
+| Build clickable menus (shops, settings, warps) | [GUI Studio Guide](GUI-Studio-Guide) |
+| Write branching NPC dialogues | [Dialogue Studio Guide](Dialogue-Studio) |
+| Convert a Java resource pack to Bedrock | [J2B Pack Converter](J2B-Pack-Converter) |
+| Let an AI assistant build inside the app | [MCP & AI Assistants](MCP-AI-Assistants) |
+| Set up the server plugins | [KaizerCore](Plugin-KaizerCore) · [KaizerExtension](Plugin-KaizerExtension) |
+| Fix a problem | [FAQ & Troubleshooting](FAQ-and-Troubleshooting) |
 
-### Latest Release — What to Download
+### Download (latest release)
 
-Download from **[GitHub Releases](https://github.com/tomzangsad/KaizerHUD-Studio/releases/latest)**:
+From **[GitHub Releases](https://github.com/tomzangsad/KaizerHUD-Studio/releases/latest)**:
 
-- `KaizerHUD Studio_*_x64-setup.exe` — **Windows Installer** *(recommended — Start Menu & Desktop shortcut)*
-- `kaizerhud-portable.exe` — **Portable Windows App** *(run directly without installing)*
-- `KaizerCore-1.0.8.jar` — **Main Server Plugin** *(Paper / Purpur / Folia `1.21.x–26.x`)*
-- `KaizerExtension-1.0.3.jar` — **Geyser 2.12+ Extension** *(optional — needed for J2B 3D furniture/displays, ModelEngine 4, and Custom Elytra)*
+- `KaizerHUD Studio_*_x64-setup.exe` — **Windows Installer** *(recommended)*
+- `kaizerhud-portable.exe` — **Portable** *(no install)*
+- `KaizerCore-1.0.9.jar` — **Server plugin** *(Paper / Purpur / Folia `1.21.x–26.x`)*
+- `KaizerExtension-1.0.3.jar` — **Geyser 2.12+ extension** *(only for J2B 3D furniture/displays, ModelEngine 4, custom elytra)*
 
-### Complete Wiki Index
+### The Four Studios
 
-- **Getting Started:** [Installation & Quick Start](Installation-and-Quick-Start)
-- **HUD Studio:**
-  - [Overview & Interface](HUD-Studio-Overview-and-Interface)
-  - [Elements Guide (Image, Animation, Text, Head, Bar, XP, Nameplate, Minimap)](HUD-Elements-Guide)
-  - [Properties, 3×3 Grid & Visibility Conditions](HUD-Properties-Grid-and-Visibility)
-  - [HUD Forge, Widgets Upload, Java Import & Export](HUD-Forge-Widgets-and-Export)
-  - [Keyboard Shortcuts & Tips](Keyboard-Shortcuts-and-Tips)
-- **GUI Studio:** [GUI Studio Guide](GUI-Studio-Guide)
-- **Dialogue Studio:** [Dialogue Studio Guide](Dialogue-Studio)
-- **J2B Pack Converter:** [J2B Pack Converter (Java → Bedrock + Geyser V2)](J2B-Pack-Converter)
-- **Server Plugins:** [Plugin: KaizerCore](Plugin-KaizerCore) · [Plugin: KaizerExtension](Plugin-KaizerExtension)
-- **Support & Source Code:** [FAQ & Troubleshooting](FAQ-and-Troubleshooting) · [Developer & Build Guide](Developer-and-Build-Guide)
+**HUD Studio** — design the in-game HUD visually: images, animations, scoreboard text, player heads, status bars, XP labels, nameplates, minimap — with a 3×3 anchor grid, PAPI visibility conditions and HUD Forge procedural art. One export covers Java *and* Bedrock.
+→ [Overview & Interface](HUD-Studio-Overview-and-Interface) · [Elements](HUD-Elements-Guide) · [Properties, Grid & Visibility](HUD-Properties-Grid-and-Visibility) · [HUD Forge & Export](HUD-Forge-Widgets-and-Export) · [Shortcuts & Tips](Keyboard-Shortcuts-and-Tips)
+
+**GUI Studio** — clickable cursor menus: buttons, items, player models, shapes, motion animations. Java sees floating hologram panels with a real mouse cursor; Bedrock gets a native-looking form — same design, one export. KaizerLive Sync can push drafts straight to your server.
+→ [GUI Studio Guide](GUI-Studio-Guide)
+
+**Dialogue Studio** — branching NPC conversations with choices, conditions (`perm:`, PAPI), replies and actions (`console:`, `menu:`, …). 6 procedural pixel-art themes, example dialogues, LuxDialogues import.
+→ [Dialogue Studio Guide](Dialogue-Studio)
+
+**J2B Pack Converter** — converts ItemsAdder / Nexo / Oraxen / CraftEngine / ModelEngine 4 Java packs into Bedrock `.mcpack` with BedrockHex colors, custom elytra, spears and furniture.
+→ [J2B Pack Converter](J2B-Pack-Converter)
+
+### For Developers
+
+[Developer & Build Guide](Developer-and-Build-Guide) — fork, dev mode, tests, build `.exe`/`.jar` yourself. Source: [github.com/tomzangsad/KaizerHUD-Studio](https://github.com/tomzangsad/KaizerHUD-Studio)
 
 ---
 
 ## ภาษาไทย
 
-### คุณคือกลุ่มไหน? — เลือกหน้าที่เหมาะกับคุณ
+### เริ่มตรงนี้
 
-| กลุ่มผู้ใช้งาน | เริ่มที่หน้านี้ | สิ่งที่ได้เรียนรู้ |
-|---|---|---|
-| **เจ้าของเซิร์ฟเวอร์ / ผู้ออกแบบ** *(ไม่ต้องเขียนโค้ด)* | [Installation & Quick Start](Installation-and-Quick-Start) | โหลดตัวติดตั้งหรือ Portable, ออกแบบ HUD/GUI, แปลงแพ็ก J2B และติดตั้งลงเซิร์ฟเวอร์ |
-| **ผู้ใช้ HUD Studio** | [Overview & Interface](HUD-Studio-Overview-and-Interface) | ครบทุกแผงเมนู, Element, Anchor 3×3, เงื่อนไข PAPI, รูปขยับ, มินิแมพ, HUD Forge และ Export |
-| **ผู้ใช้ GUI Studio** | [GUI Studio Guide](GUI-Studio-Guide) | สร้างเมนูเคอร์เซอร์สำหรับ Java (`TextDisplay`) และ Bedrock (`SimpleForm`), World Map และ KaizerLive Sync |
-| **ผู้ใช้ Dialogue Studio** | [Dialogue Studio Guide](Dialogue-Studio) | บทสนทนา NPC แยกเส้นทางพร้อมตัวเลือก เงื่อนไข และแอ็กชัน — ธีมในตัว 6 แบบ ใช้ได้ทั้ง Java และ Bedrock |
-| **ผู้ใช้ J2B Pack Converter** | [J2B Pack Converter](J2B-Pack-Converter) | แปลงแพ็ก ItemsAdder / Nexo / Oraxen / CraftEngine / ModelEngine 4 พร้อม BedrockHex, Custom 2D/3D Elytra, หอก 2D และเฟอร์นิเจอร์ |
-| **แอดมินเซิร์ฟเวอร์ (ปลั๊กอิน)** | [Plugin: KaizerCore](Plugin-KaizerCore) · [Plugin: KaizerExtension](Plugin-KaizerExtension) | ติดตั้ง `.jar`, ตั้งค่า HUD / GUI / BedrockHex / Display & Hologram Bridge, คำสั่ง และ Permission |
-| **นักพัฒนา (Fork / Clone / Build)** | [Developer & Build Guide](Developer-and-Build-Guide) | เตรียมเครื่อง, รัน Dev Mode, เทสต์ และ Build `.exe` / ตัวติดตั้ง / `.jar` เอง |
+| อยากทำอะไร | ไปที่ |
+|---|---|
+| ติดตั้งและทำ HUD/เมนูแรกใน 10 นาที | [Installation & Quick Start](Installation-and-Quick-Start) |
+| ออกแบบ HUD (หลอดเลือด ข้อความ มินิแมพ รูปขยับ) | [HUD Studio Guide](HUD-Studio-Overview-and-Interface) |
+| สร้างเมนูคลิกได้ (ร้านค้า ตั้งค่า วาร์ป) | [GUI Studio Guide](GUI-Studio-Guide) |
+| เขียนบทสนทนา NPC แยกเส้นทาง | [Dialogue Studio Guide](Dialogue-Studio) |
+| แปลง resource pack Java เป็น Bedrock | [J2B Pack Converter](J2B-Pack-Converter) |
+| ให้ AI ช่วยสร้างในแอป | [MCP & AI Assistants](MCP-AI-Assistants) |
+| ติดตั้งปลั๊กอินเซิร์ฟเวอร์ | [KaizerCore](Plugin-KaizerCore) · [KaizerExtension](Plugin-KaizerExtension) |
+| แก้ปัญหา | [FAQ & Troubleshooting](FAQ-and-Troubleshooting) |
 
-### ไฟล์ดาวน์โหลดล่าสุด
+### ดาวน์โหลด (รุ่นล่าสุด)
 
-ดาวน์โหลดได้จากหน้า **[GitHub Releases](https://github.com/tomzangsad/KaizerHUD-Studio/releases/latest)**:
+จากหน้า **[GitHub Releases](https://github.com/tomzangsad/KaizerHUD-Studio/releases/latest)**:
 
-- `KaizerHUD Studio_*_x64-setup.exe` — **ตัวติดตั้ง Windows** *(แนะนำ — สร้างไอคอน Desktop / Start Menu)*
-- `kaizerhud-portable.exe` — **ตัวโปรแกรมแบบพกพา** *(เปิดใช้งานได้ทันที ไม่ต้องติดตั้ง)*
-- `KaizerCore-1.0.8.jar` — **ปลั๊กอินเซิร์ฟเวอร์หลัก** *(Paper / Purpur / Folia `1.21.x–26.x`)*
-- `KaizerExtension-1.0.3.jar` — **Geyser 2.12+ Extension** *(สำหรับ J2B เฟอร์นิเจอร์ 3D/Display, ModelEngine 4 และ Custom Elytra)*
+- `KaizerHUD Studio_*_x64-setup.exe` — **ตัวติดตั้ง Windows** *(แนะนำ)*
+- `kaizerhud-portable.exe` — **แบบพกพา** *(ไม่ต้องติดตั้ง)*
+- `KaizerCore-1.0.9.jar` — **ปลั๊กอินเซิร์ฟเวอร์** *(Paper / Purpur / Folia `1.21.x–26.x`)*
+- `KaizerExtension-1.0.3.jar` — **Geyser 2.12+ extension** *(เฉพาะ J2B เฟอร์นิเจอร์ 3D/Display, ModelEngine 4, elytra)*
 
-### สารบัญ Wiki ทั้งหมด
+### Studio ทั้งสี่
 
-- **เริ่มต้นใช้งาน:** [ดาวน์โหลดและเริ่มต้นใช้งาน (Installation & Quick Start)](Installation-and-Quick-Start)
-- **HUD Studio:**
-  - [ภาพรวมและโครงสร้างหน้าจอ (Overview & Interface)](HUD-Studio-Overview-and-Interface)
-  - [คู่มือ Element ทั้งหมดและรูปเคลื่อนไหว (Elements Guide)](HUD-Elements-Guide)
-  - [คุณสมบัติ, ระบบตาราง Anchor 3×3 และเงื่อนไข PAPI (Properties, Grid & Visibility)](HUD-Properties-Grid-and-Visibility)
-  - [HUD Forge, อัปโหลด Widgets, นำเข้า Java HUD และ Export](HUD-Forge-Widgets-and-Export)
-  - [คีย์ลัดและเคล็ดลับ (Keyboard Shortcuts & Tips)](Keyboard-Shortcuts-and-Tips)
-- **GUI Studio:** [คู่มือ GUI Studio (เมนูเคอร์เซอร์ Java + Bedrock)](GUI-Studio-Guide)
-- **Dialogue Studio:** [คู่มือ Dialogue Studio (บทสนทนา NPC แบบโต้ตอบ)](Dialogue-Studio)
-- **J2B Pack Converter:** [คู่มือ J2B แปลงแพ็ก Java → Bedrock + Geyser V2](J2B-Pack-Converter)
-- **ปลั๊กอินเซิร์ฟเวอร์:** [KaizerCore](Plugin-KaizerCore) · [KaizerExtension](Plugin-KaizerExtension)
-- **ช่วยเหลือและนักพัฒนา:** [คำถามที่พบบ่อย (FAQ & Troubleshooting)](FAQ-and-Troubleshooting) · [คู่มือนักพัฒนา (Developer & Build Guide)](Developer-and-Build-Guide)
+**HUD Studio** — ออกแบบ HUD ในเกมแบบ visual: รูป, รูปขยับ, ข้อความ scoreboard, หัวผู้เล่น, หลอดสถานะ, XP, nameplate, มินิแมพ พร้อมตาราง anchor 3×3, เงื่อนไข PAPI และ HUD Forge สร้าง art ในตัว export ครั้งเดียวใช้ได้ทั้ง Java *และ* Bedrock
+→ [ภาพรวม & หน้าจอ](HUD-Studio-Overview-and-Interface) · [Elements](HUD-Elements-Guide) · [Properties, Grid & Visibility](HUD-Properties-Grid-and-Visibility) · [HUD Forge & Export](HUD-Forge-Widgets-and-Export) · [คีย์ลัด & เคล็ดลับ](Keyboard-Shortcuts-and-Tips)
+
+**GUI Studio** — เมนูเคอร์เซอร์คลิกได้: ปุ่ม, ไอเทม, โมเดลผู้เล่น, shape, อนิเมชัน Java เห็นเป็น panel hologram ลอยพร้อมเคอร์เซอร์เมาส์จริง ส่วน Bedrock ได้ฟอร์มหน้าตา native — ออกแบบครั้งเดียว export ครั้งเดียว และ KaizerLive Sync ส่ง draft ขึ้นเซิร์ฟเวอร์ได้ทันที
+→ [GUI Studio Guide](GUI-Studio-Guide)
+
+**Dialogue Studio** — บทสนทนา NPC แยกเส้นทางพร้อมตัวเลือก, เงื่อนไข (`perm:`, PAPI), คำตอบกลับ และแอ็กชัน (`console:`, `menu:` ฯลฯ) ธีม pixel-art ในตัว 6 แบบ, บทสนทนาตัวอย่าง, import จาก LuxDialogues
+→ [Dialogue Studio Guide](Dialogue-Studio)
+
+**J2B Pack Converter** — แปลง pack Java ของ ItemsAdder / Nexo / Oraxen / CraftEngine / ModelEngine 4 เป็น `.mcpack` ของ Bedrock พร้อมสี BedrockHex, elytra, หอก และเฟอร์นิเจอร์
+→ [J2B Pack Converter](J2B-Pack-Converter)
+
+### สำหรับนักพัฒนา
+
+[Developer & Build Guide](Developer-and-Build-Guide) — fork, dev mode, เทสต์ และ build `.exe`/`.jar` เอง ซอร์ส: [github.com/tomzangsad/KaizerHUD-Studio](https://github.com/tomzangsad/KaizerHUD-Studio)
