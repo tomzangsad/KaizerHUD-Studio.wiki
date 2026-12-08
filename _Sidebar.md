@@ -12,6 +12,9 @@
 ### GUI Studio
 - [GUI Studio Guide](GUI-Studio-Guide)
 
+### Dialogue Studio
+- [Dialogue Studio Guide](Dialogue-Studio)
+
 ### J2B Pack Converter
 - [J2B Pack Converter](J2B-Pack-Converter)
 

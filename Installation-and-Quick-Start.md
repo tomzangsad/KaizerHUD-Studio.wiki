@@ -17,8 +17,8 @@ Download ready-to-use files directly from **[GitHub Releases](https://github.com
 |---|---|---|
 | `KaizerHUD Studio_*_x64-setup.exe` | **Windows Installer** *(recommended)* | Run to install on Windows with Start Menu & Desktop shortcuts |
 | `kaizerhud-portable.exe` | **Portable Windows Edition** *(no install)* | Double-click and run directly anywhere |
-| `KaizerCore-1.0.7.jar` | **HUD Studio + GUI Studio + J2B Server Features** *(required on server)* | Server `plugins/` folder (Paper / Purpur / Folia `1.21.x–26.x`) |
-| `KaizerExtension-1.0.2.jar` | **J2B Geyser 2.12+ Extension** *(for 3D Furniture/Displays, ModelEngine 4 & Custom 2D/3D Elytra)* | `plugins/Geyser-Spigot/extensions/` *(or proxy/standalone Geyser `extensions/`)* |
+| `KaizerCore-1.0.8.jar` | **HUD Studio + GUI Studio + J2B Server Features** *(required on server)* | Server `plugins/` folder (Paper / Purpur / Folia `1.21.x–26.x`) |
+| `KaizerExtension-1.0.3.jar` | **J2B Geyser 2.12+ Extension** *(for 3D Furniture/Displays, ModelEngine 4 & Custom 2D/3D Elytra)* | `plugins/Geyser-Spigot/extensions/` *(or proxy/standalone Geyser `extensions/`)* |
 
 > **Note:** `Source code (zip)` and `Source code (tar.gz)` on GitHub Releases are only for developers reading or compiling the source code.
 
@@ -65,8 +65,8 @@ See [J2B Pack Converter](J2B-Pack-Converter) for full details.
 |---|---|---|
 | `KaizerHUD Studio_*_x64-setup.exe` | **ตัวติดตั้งโปรแกรมบน Windows** *(แนะนำ)* | ดับเบิลคลิกติดตั้งลงเครื่อง พร้อมสร้างไอคอน Desktop / Start Menu |
 | `kaizerhud-portable.exe` | **ตัวโปรแกรมแบบพกพา** *(ไม่ต้องติดตั้ง)* | ดับเบิลคลิกเปิดใช้งานได้ทันที |
-| `KaizerCore-1.0.7.jar` | **ปลั๊กอินหลักสำหรับ HUD + GUI + J2B** *(จำเป็นสำหรับเซิร์ฟเวอร์)* | โฟลเดอร์ `plugins/` ของเซิร์ฟเวอร์ (Paper / Purpur / Folia `1.21.x–26.x`) |
-| `KaizerExtension-1.0.2.jar` | **Geyser 2.12+ Extension สำหรับ J2B** *(เฟอร์นิเจอร์ 3D/Display, ModelEngine 4, Custom Elytra)* | `plugins/Geyser-Spigot/extensions/` *(หรือโฟลเดอร์ `extensions/` ของ Geyser)* |
+| `KaizerCore-1.0.8.jar` | **ปลั๊กอินหลักสำหรับ HUD + GUI + J2B** *(จำเป็นสำหรับเซิร์ฟเวอร์)* | โฟลเดอร์ `plugins/` ของเซิร์ฟเวอร์ (Paper / Purpur / Folia `1.21.x–26.x`) |
+| `KaizerExtension-1.0.3.jar` | **Geyser 2.12+ Extension สำหรับ J2B** *(เฟอร์นิเจอร์ 3D/Display, ModelEngine 4, Custom Elytra)* | `plugins/Geyser-Spigot/extensions/` *(หรือโฟลเดอร์ `extensions/` ของ Geyser)* |
 
 ### 2. ปลั๊กอินพื้นฐานที่เซิร์ฟเวอร์ควรมี
 

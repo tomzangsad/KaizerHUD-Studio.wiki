@@ -7,10 +7,10 @@
 ## English
 
 ### Q1. Why do I need the `KaizerCore` plugin (and `KaizerExtension`)?
-`KaizerCore` (`KaizerCore-1.0.7.jar`) is the unified live server plugin for everything exported from KaizerHUD Studio:
+`KaizerCore` (`KaizerCore-1.0.8.jar`) is the unified live server plugin for everything exported from KaizerHUD Studio:
 - **HUD Studio:** Streams live stats, PAPI placeholders, custom bars, and visibility flags via `bossbar` or `title` to Bedrock players without affecting Java players.
 - **GUI Studio:** Renders floating Java `TextDisplay` / `Mannequin` menus and custom Bedrock `SimpleForm` UIs.
-- **J2B + BedrockHex + Display Bridge:** Converts Java `#RRGGBB` Hex gradients and SmallCaps for Bedrock, bridges `TextDisplay` / `ItemDisplay` / `BlockDisplay` holograms (e.g., FancyHolograms) and 3D custom armor (paired with `KaizerExtension-1.0.2.jar` in `plugins/Geyser-Spigot/extensions/`).
+- **J2B + BedrockHex + Display Bridge:** Converts Java `#RRGGBB` Hex gradients and SmallCaps for Bedrock, bridges `TextDisplay` / `ItemDisplay` / `BlockDisplay` holograms (e.g., FancyHolograms) and 3D custom armor (paired with `KaizerExtension-1.0.3.jar` in `plugins/Geyser-Spigot/extensions/`).
 
 ---
 
@@ -93,10 +93,10 @@ Test placeholders anytime with `/papi parse me %placeholder%`.
 ## ภาษาไทย
 
 ### Q1. ทำไมต้องใช้ปลั๊กอิน `KaizerCore` (และ `KaizerExtension`)?
-`KaizerCore` (`KaizerCore-1.0.7.jar`) คือปลั๊กอินเซิร์ฟเวอร์หลักตัวเดียวที่เชื่อมไฟล์ทั้งหมดจาก KaizerHUD Studio เข้ากับเซิร์ฟเวอร์จริง:
+`KaizerCore` (`KaizerCore-1.0.8.jar`) คือปลั๊กอินเซิร์ฟเวอร์หลักตัวเดียวที่เชื่อมไฟล์ทั้งหมดจาก KaizerHUD Studio เข้ากับเซิร์ฟเวอร์จริง:
 - **HUD Studio:** ดึงค่า HP, PAPI Placeholder และเงื่อนไขต่างๆ ส่งให้ผู้เล่น Bedrock แบบเรียลไทม์ผ่าน `bossbar` หรือ `title` โดยไม่กระทบผู้เล่น Java
 - **GUI Studio:** แสดงเมนู `TextDisplay` / `Mannequin` ฝั่ง Java และ `SimpleForm` ฝั่ง Bedrock
-- **J2B + BedrockHex + Display Bridge:** แปลงสี Hex `#RRGGBB` และ SmallCaps ให้ผู้เล่น Bedrock รวมถึงเชื่อม Hologram (`TextDisplay`/`ItemDisplay`/`BlockDisplay` เช่น FancyHolograms) และเกราะ 3D (คู่กับ `KaizerExtension-1.0.2.jar` ใน `plugins/Geyser-Spigot/extensions/`)
+- **J2B + BedrockHex + Display Bridge:** แปลงสี Hex `#RRGGBB` และ SmallCaps ให้ผู้เล่น Bedrock รวมถึงเชื่อม Hologram (`TextDisplay`/`ItemDisplay`/`BlockDisplay` เช่น FancyHolograms) และเกราะ 3D (คู่กับ `KaizerExtension-1.0.3.jar` ใน `plugins/Geyser-Spigot/extensions/`)
 
 ---
 
