@@ -15,7 +15,7 @@
 - **Universal Display & FancyHolograms Bridge (`bedrock.display-bridge`):**
   - `BedrockDisplayBridge`: renders `ITEM_DISPLAY` (CraftEngine/IA/Nexo furniture, 3D spinning `type: item` elements, vanilla items/tools) and `BLOCK_DISPLAY` (via Paper runtime `Block.stateById`) on `kaizer:item_display` with 60fps MoLang billboards.
   - `BedrockTextDisplayBridge`: adds pixel-accurate **`LEFT` / `RIGHT` alignment** and smooth **`VERTICAL` / `HORIZONTAL` single-axis billboard tracking** to Geyser 2.12+'s `TEXT_DISPLAY` renderer.
-- **Native 1-Entity ModelEngine 4 (`BedrockModelBridge`)**, **Custom 2D/3D Elytra (`bedrock.custom-elytras`)**, **Built-in MoreRows (`bedrock.more-rows`)**, and **Thrown Trident Fix (`bedrock.fix-thrown-tridents`)**.
+- **Native 1-Entity ModelEngine 4 (`BedrockModelBridge`)**, **Custom 2D/3D Elytra (`bedrock.custom-elytras`)**, **Built-in MoreRows (`bedrock.more-rows`)**, **Thrown Trident Fix (`bedrock.fix-thrown-tridents`)**, and **Java font-art item tooltips on Bedrock (`bedrock.custom-tooltips`, from the J2B Tooltip tab)**.
 
 ### Commands & Permissions
 - `/kcore open <menu> [player]`, `close`, `list`, `reload`, `fov <deg>`, `speed <x>` (`/kui` alias works too)
@@ -37,7 +37,7 @@
 - **GUI Studio + KaizerLive Sync** (`/kcore link`)
 - **BedrockHex V2:** ไล่สี RGB OKLab บน Bedrock ครบทุกช่องทางข้อความ
 - **Universal Display & FancyHolograms Bridge:** รองรับครบ `TEXT_DISPLAY` (จัดแนวซ้าย/ขวาตรงขอบ + หมุน `VERTICAL`/`HORIZONTAL`), `BLOCK_DISPLAY`, `ITEM_DISPLAY`, เฟอร์นิเจอร์ CraftEngine/IA/Nexo และลูกโลกหมุน 3D
-- **ModelEngine 4 แบบ 1 Entity**, **Custom 2D/3D Elytra**, **MoreRows ในตัว**, และ **แก้สามง่ามลอย 3D**
+- **ModelEngine 4 แบบ 1 Entity**, **Custom 2D/3D Elytra**, **MoreRows ในตัว**, **แก้สามง่ามลอย 3D** และ **tooltip ไอเทมแบบวาดด้วยฟอนต์ของ Java บน Bedrock (`bedrock.custom-tooltips` จากแท็บ Tooltip ของ J2B)**
 
 ### คำสั่งหลัก
 - `/kcore open|close|list|reload|fov|speed` (`/kui` ยังใช้ได้)

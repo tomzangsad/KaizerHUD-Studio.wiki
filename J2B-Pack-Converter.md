@@ -43,6 +43,21 @@
 7. **Lossless Pack Compression (`atlas.rs`)**
    - Adaptive PNG filtering, `Rgb8` for opaque images, transparent RGB zeroing, removal of `.next_power_of_two()` empty padding, repeated-frame deduplication, and compact JSON reduce unpacked pack size by **~85%** with zero visual quality loss.
 
+### Custom Item Tooltips (Tooltip tab)
+Packs like **MMOItems / ItemsAdder / Nexo / Oraxen** draw framed tooltip cards on Java by putting wide font glyphs (top, middle, section headers, bottom) at the start of the item name and every lore line. Bedrock cannot do that with fonts, so J2B rebuilds the card with JSON UI — **pixel for pixel** — together with KaizerCore.
+
+1. Scan the pack. Tooltip parts are detected automatically (from `font/*.json`, or ItemsAdder `font_images` when you add the plugin folder) with their exact Java position. Use **+ Item Configs…** to load MMOItems / ItemsAdder item files so you can preview real items.
+2. The **Tooltip** tab shows **Java** and **Bedrock** side by side. Untick parts you don't want, fix a part's role or X if needed, and set **Rows** to the longest tooltip you use.
+3. Export as usual. Install **KaizerCore** with PacketEvents (`bedrock.custom-tooltips: true`, on by default). It rewrites items **only in packets to Bedrock players**: it removes the art glyphs and adds an invisible row header that the pack reads.
+4. **Calibrate once in game** if lines drift: change **Bedrock Line Padding**, **Text X/Y** and **Cursor X/Y** in the tab, then re-export.
+
+| | Typical font-art Bedrock pack | J2B Tooltip |
+|---|---|---|
+| Card built from | one image per item, matched by name | the same art strips as Java, row by row |
+| New items | edit the pack again | work automatically |
+| Controls per slot | grows with every item (lag when opening chests) | fixed `rows + 8` |
+
+Notes: players in **Creative** mode see the plain tooltip (their items are never rewritten). Touch / controller players get the card in the "selected item" popup.
 ### Server Installation
 1. Export from **J2B** (choose your Geyser server folder in the shared selector).
 2. Drop the exported files onto your server:
@@ -77,6 +92,21 @@
 6. **ระบบ Display Entity / เฟอร์นิเจอร์ / โฮโลแกรม (`pack.rs`, `geometry.rs`)** — ใส่ `kaizer:item_display` พร้อม Billboard 60fps (`kaizer:bb`), โหมดปรับมุมบล็อก/ไอเท็ม (`kaizer:mode`), กรองเปลือก outline กลับด้าน (`dx * dy * dz < -1e-6`), ซ่อนหัว Shulker Hitbox, และ MoreRows
 7. **ลดขนาดแพ็กแบบไม่เสียความคมชัด (~85%)** — บีบอัด PNG แบบ Adaptive + `Rgb8`, ตัด padding ว่าง, deduplicate เฟรมซ้ำ, และย่อ JSON แบบ Compact
 
+### Tooltip ไอเทมแบบกำหนดเอง (แท็บ Tooltip)
+pack อย่าง **MMOItems / ItemsAdder / Nexo / Oraxen** วาดการ์ด tooltip บน Java ด้วย glyph ฟอนต์กว้าง ๆ (หัว, กลาง, หัวข้อย่อย, ท้าย) ไว้หน้าชื่อไอเทมและทุกบรรทัด lore ซึ่ง Bedrock ทำด้วยฟอนต์แบบนั้นไม่ได้ J2B จึงสร้างการ์ดใหม่ด้วย JSON UI ร่วมกับ KaizerCore ให้ **ตรงทุกพิกเซล**
+
+1. สแกน pack ระบบจะหาชิ้นส่วน tooltip ให้เองพร้อมตำแหน่งที่ Java วาดจริง (จาก `font/*.json` หรือ `font_images` ของ ItemsAdder เมื่อเพิ่มโฟลเดอร์ปลั๊กอิน) กด **+ Item Configs…** เพื่อโหลดไฟล์ไอเทม MMOItems / ItemsAdder มาดูตัวอย่างไอเทมจริง
+2. แท็บ **Tooltip** แสดง **Java** กับ **Bedrock** เทียบกัน ติ๊กออกชิ้นที่ไม่ใช้ แก้บทบาทหรือ X ของชิ้นได้ และตั้ง **Rows** ให้เท่ากับ tooltip ที่ยาวที่สุด
+3. Export ตามปกติ แล้วติดตั้ง **KaizerCore** พร้อม PacketEvents (`bedrock.custom-tooltips: true` เปิดอยู่แล้ว) ปลั๊กอินจะแก้ไอเทม **เฉพาะในแพ็กเก็ตที่ส่งให้ผู้เล่น Bedrock** โดยเอา glyph ภาพออกและใส่หัวข้อมูลแถวที่มองไม่เห็นให้ pack อ่าน
+4. **ปรับเทียบในเกมครั้งเดียว** ถ้าบรรทัดเหลื่อม: แก้ **Bedrock Line Padding**, **Text X/Y** และ **Cursor X/Y** ในแท็บแล้ว export ใหม่
+
+| | pack Bedrock แบบวาดด้วยฟอนต์ทั่วไป | J2B Tooltip |
+|---|---|---|
+| การ์ดสร้างจาก | ภาพ 1 รูปต่อไอเทม จับคู่ด้วยชื่อ | แถบภาพชุดเดียวกับ Java ทีละแถว |
+| ไอเทมใหม่ | ต้องแก้ pack ใหม่ | ใช้ได้เลยอัตโนมัติ |
+| control ต่อช่อง | เพิ่มทุกครั้งที่เพิ่มไอเทม (แลคตอนเปิดกล่อง) | คงที่ `rows + 8` |
+
+หมายเหตุ: ผู้เล่นโหมด **Creative** จะเห็น tooltip ธรรมดา (ไอเทมของเขาจะไม่ถูกแก้) ส่วนผู้เล่นจอสัมผัส / คอนโทรลเลอร์จะเห็นการ์ดในหน้าต่าง "ไอเทมที่เลือก"
 ### การติดตั้งบนเซิร์ฟเวอร์
 1. กด **Export** จากแท็บ **J2B** (เลือกโฟลเดอร์ Geyser ให้ตรงกับเซิร์ฟ)
 2. วาง `kaizerj2b.mcpack` ในโฟลเดอร์ `packs/` ของ Geyser, วาง `geyser_item_mappings.json` ใน `custom_mappings/`, และวาง `bedrockhex.json` ใน `plugins/KaizerCore/`
