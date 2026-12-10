@@ -23,6 +23,7 @@
 
 ### Server Plugins
 - [KaizerCore (All-in-One Plugin)](Plugin-KaizerCore)
+- [KaizerProxy (Velocity Proxy)](Plugin-KaizerProxy)
 - [KaizerExtension (Geyser 2.12+)](Plugin-KaizerExtension)
 
 ### Help & Developers

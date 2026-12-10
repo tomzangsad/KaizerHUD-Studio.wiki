@@ -2,8 +2,8 @@
 
 [English](#english) · [ภาษาไทย](#ภาษาไทย)
 
-> **100% Free & Open Source (GPL-3.0)** — one visual studio for **Minecraft Java & Bedrock** (via GeyserMC): **HUD Studio**, **GUI Studio**, **Dialogue Studio** and **J2B Pack Converter**, plus the server plugins **KaizerCore** and **KaizerExtension**.
-> **ใช้งานฟรี 100% (GPL-3.0)** — โปรแกรมเดียวครบสำหรับ **Minecraft Java & Bedrock** (ผ่าน GeyserMC): **HUD Studio**, **GUI Studio**, **Dialogue Studio** และ **J2B Pack Converter** พร้อมปลั๊กอินเซิร์ฟเวอร์ **KaizerCore** และ **KaizerExtension**
+> **100% Free & Open Source (GPL-3.0)** — one visual studio for **Minecraft Java & Bedrock** (via GeyserMC): **HUD Studio**, **GUI Studio**, **Dialogue Studio** and **J2B Pack Converter**, plus the server plugins **KaizerCore**, **KaizerProxy** (Velocity) and **KaizerExtension**.
+> **ใช้งานฟรี 100% (GPL-3.0)** — โปรแกรมเดียวครบสำหรับ **Minecraft Java & Bedrock** (ผ่าน GeyserMC): **HUD Studio**, **GUI Studio**, **Dialogue Studio** และ **J2B Pack Converter** พร้อมปลั๊กอินเซิร์ฟเวอร์ **KaizerCore**, **KaizerProxy** (Velocity) และ **KaizerExtension**
 
 ---
 
@@ -19,17 +19,18 @@
 | Write branching NPC dialogues | [Dialogue Studio Guide](Dialogue-Studio) |
 | Convert a Java resource pack to Bedrock | [J2B Pack Converter](J2B-Pack-Converter) |
 | Let an AI assistant build inside the app | [MCP & AI Assistants](MCP-AI-Assistants) |
-| Set up the server plugins | [KaizerCore](Plugin-KaizerCore) · [KaizerExtension](Plugin-KaizerExtension) |
+| Set up the server plugins | [KaizerCore](Plugin-KaizerCore) · [KaizerProxy (Velocity)](Plugin-KaizerProxy) · [KaizerExtension](Plugin-KaizerExtension) |
 | Fix a problem | [FAQ & Troubleshooting](FAQ-and-Troubleshooting) |
 
 ### Download (latest release)
 
 From **[GitHub Releases](https://github.com/tomzangsad/KaizerHUD-Studio/releases/latest)**:
 
-- `KaizerHUD Studio_*_x64-setup.exe` — **Windows Installer** *(recommended)*
-- `kaizerhud-portable.exe` — **Portable** *(no install)*
-- `KaizerCore-1.0.9.jar` — **Server plugin** *(Paper / Purpur / Folia `1.21.x–26.x`)*
-- `KaizerExtension-1.0.3.jar` — **Geyser 2.12+ extension** *(only for J2B 3D furniture/displays, ModelEngine 4, custom elytra)*
+- `KaizerHUD-Studio_*_x64-setup.exe` — **Windows Installer** *(recommended — In-App Auto-Updater)*
+- `KaizerCore-1.1.0.jar` — **Server plugin** *(Paper / Purpur / Folia `1.21.x–26.x`)*
+- `KaizerProxy-1.0.0.jar` — **Velocity proxy plugin** *(for networks running Geyser on Velocity)*
+- `KaizerExtension-1.0.3.jar` — **Geyser 2.12+ extension** *(for J2B 3D furniture/displays, BetterModel/ModelEngine, custom elytra)*
+- `KaizerHUD-Studio_*_amd64.AppImage` / `.deb` — **Linux Desktop App**
 
 ### The Four Studios
 
@@ -42,7 +43,7 @@ From **[GitHub Releases](https://github.com/tomzangsad/KaizerHUD-Studio/releases
 **Dialogue Studio** — branching NPC conversations with choices, conditions (`perm:`, PAPI), replies and actions (`console:`, `menu:`, …). 6 procedural pixel-art themes, example dialogues, LuxDialogues import.
 → [Dialogue Studio Guide](Dialogue-Studio)
 
-**J2B Pack Converter** — converts ItemsAdder / Nexo / Oraxen / CraftEngine / ModelEngine 4 Java packs into Bedrock `.mcpack` with BedrockHex colors, custom elytra, spears and furniture.
+**J2B Pack Converter** — converts ItemsAdder / Nexo / Oraxen / CraftEngine / ModelEngine 4 / BetterModel 3.x Java packs into Bedrock `.mcpack` with BedrockHex colors, custom item tooltips, custom elytra, spears and furniture.
 → [J2B Pack Converter](J2B-Pack-Converter)
 
 ### For Developers
@@ -63,17 +64,18 @@ From **[GitHub Releases](https://github.com/tomzangsad/KaizerHUD-Studio/releases
 | เขียนบทสนทนา NPC แยกเส้นทาง | [Dialogue Studio Guide](Dialogue-Studio) |
 | แปลง resource pack Java เป็น Bedrock | [J2B Pack Converter](J2B-Pack-Converter) |
 | ให้ AI ช่วยสร้างในแอป | [MCP & AI Assistants](MCP-AI-Assistants) |
-| ติดตั้งปลั๊กอินเซิร์ฟเวอร์ | [KaizerCore](Plugin-KaizerCore) · [KaizerExtension](Plugin-KaizerExtension) |
+| ติดตั้งปลั๊กอินเซิร์ฟเวอร์ | [KaizerCore](Plugin-KaizerCore) · [KaizerProxy (Velocity)](Plugin-KaizerProxy) · [KaizerExtension](Plugin-KaizerExtension) |
 | แก้ปัญหา | [FAQ & Troubleshooting](FAQ-and-Troubleshooting) |
 
 ### ดาวน์โหลด (รุ่นล่าสุด)
 
 จากหน้า **[GitHub Releases](https://github.com/tomzangsad/KaizerHUD-Studio/releases/latest)**:
 
-- `KaizerHUD Studio_*_x64-setup.exe` — **ตัวติดตั้ง Windows** *(แนะนำ)*
-- `kaizerhud-portable.exe` — **แบบพกพา** *(ไม่ต้องติดตั้ง)*
-- `KaizerCore-1.0.9.jar` — **ปลั๊กอินเซิร์ฟเวอร์** *(Paper / Purpur / Folia `1.21.x–26.x`)*
-- `KaizerExtension-1.0.3.jar` — **Geyser 2.12+ extension** *(เฉพาะ J2B เฟอร์นิเจอร์ 3D/Display, ModelEngine 4, elytra)*
+- `KaizerHUD-Studio_*_x64-setup.exe` — **ตัวติดตั้ง Windows** *(แนะนำ — อัปเดตในแอปอัตโนมัติ)*
+- `KaizerCore-1.1.0.jar` — **ปลั๊กอินเซิร์ฟเวอร์** *(Paper / Purpur / Folia `1.21.x–26.x`)*
+- `KaizerProxy-1.0.0.jar` — **ปลั๊กอิน Velocity Proxy** *(สำหรับเครือข่ายที่รัน Geyser บน Velocity)*
+- `KaizerExtension-1.0.3.jar` — **Geyser 2.12+ extension** *(สำหรับ J2B เฟอร์นิเจอร์ 3D/Display, BetterModel/ModelEngine, elytra)*
+- `KaizerHUD-Studio_*_amd64.AppImage` / `.deb` — **โปรแกรมสำหรับ Linux**
 
 ### Studio ทั้งสี่
 
@@ -86,7 +88,7 @@ From **[GitHub Releases](https://github.com/tomzangsad/KaizerHUD-Studio/releases
 **Dialogue Studio** — บทสนทนา NPC แยกเส้นทางพร้อมตัวเลือก, เงื่อนไข (`perm:`, PAPI), คำตอบกลับ และแอ็กชัน (`console:`, `menu:` ฯลฯ) ธีม pixel-art ในตัว 6 แบบ, บทสนทนาตัวอย่าง, import จาก LuxDialogues
 → [Dialogue Studio Guide](Dialogue-Studio)
 
-**J2B Pack Converter** — แปลง pack Java ของ ItemsAdder / Nexo / Oraxen / CraftEngine / ModelEngine 4 เป็น `.mcpack` ของ Bedrock พร้อมสี BedrockHex, elytra, หอก และเฟอร์นิเจอร์
+**J2B Pack Converter** — แปลง pack Java ของ ItemsAdder / Nexo / Oraxen / CraftEngine / ModelEngine 4 / BetterModel 3.x เป็น `.mcpack` ของ Bedrock พร้อมสี BedrockHex, tooltip ไอเทม, elytra, หอก และเฟอร์นิเจอร์
 → [J2B Pack Converter](J2B-Pack-Converter)
 
 ### สำหรับนักพัฒนา

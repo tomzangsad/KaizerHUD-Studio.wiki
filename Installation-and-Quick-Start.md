@@ -15,10 +15,11 @@ Download ready-to-use files directly from **[GitHub Releases](https://github.com
 
 | File | Needed For | Where It Goes |
 |---|---|---|
-| `KaizerHUD Studio_*_x64-setup.exe` | **Windows Installer** *(recommended)* | Run to install on Windows with Start Menu & Desktop shortcuts |
-| `kaizerhud-portable.exe` | **Portable Windows Edition** *(no install)* | Double-click and run directly anywhere |
-| `KaizerCore-1.0.8.jar` | **HUD Studio + GUI Studio + J2B Server Features** *(required on server)* | Server `plugins/` folder (Paper / Purpur / Folia `1.21.x–26.x`) |
-| `KaizerExtension-1.0.3.jar` | **J2B Geyser 2.12+ Extension** *(for 3D Furniture/Displays, ModelEngine 4 & Custom 2D/3D Elytra)* | `plugins/Geyser-Spigot/extensions/` *(or proxy/standalone Geyser `extensions/`)* |
+| `KaizerHUD-Studio_*_x64-setup.exe` | **Windows Installer** *(recommended — In-App Auto-Updater)* | Run to install on Windows with Start Menu & Desktop shortcuts |
+| `KaizerCore-1.1.0.jar` | **HUD Studio + GUI Studio + Dialogue + J2B Server Features** *(required on backend)* | Server `plugins/` folder (Paper / Purpur / Folia `1.21.x–26.x`) |
+| `KaizerProxy-1.0.0.jar` | **Velocity Proxy Bridge** *(only if Geyser runs on Velocity)* | Velocity `plugins/` folder next to `Geyser-Velocity` |
+| `KaizerExtension-1.0.3.jar` | **J2B Geyser 2.12+ Extension** *(for 3D Furniture/Displays, BetterModel/ModelEngine & Custom 2D/3D Elytra)* | `plugins/Geyser-Spigot/extensions/` *(or Velocity `plugins/Geyser-Velocity/extensions/`)* |
+| `KaizerHUD-Studio_*_amd64.AppImage` / `.deb` | **Linux Desktop App** *(AppImage supports In-App Auto-Updater)* | Run on Linux (`chmod +x` for AppImage, or `dpkg -i` for `.deb`) |
 
 > **Note:** `Source code (zip)` and `Source code (tar.gz)` on GitHub Releases are only for developers reading or compiling the source code.
 
@@ -27,11 +28,11 @@ Download ready-to-use files directly from **[GitHub Releases](https://github.com
 - **Required:** **Paper / Purpur / Folia `1.21.x–26.x`** (Java 21+), [GeyserMC 2.12+](https://geysermc.org/) + **Floodgate** (for Bedrock players)
 - **Recommended:** [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/), [PacketEvents 2.14+](https://modrinth.com/plugin/packetevents) (GUI camera lock, HUD title pause, BedrockHex packets, Display/Hologram Bridges, MoreRows, Thrown Trident Fix)
 
-See [Plugin: KaizerCore](Plugin-KaizerCore) and [Plugin: KaizerExtension](Plugin-KaizerExtension) for complete setup details.
+See [Plugin: KaizerCore](Plugin-KaizerCore), [Plugin: KaizerProxy (Velocity)](Plugin-KaizerProxy), and [Plugin: KaizerExtension](Plugin-KaizerExtension) for complete setup details.
 
 ### 3. Quick Start — HUD Studio
 
-1. Open **KaizerHUD Studio** (from Start Menu or `kaizerhud-portable.exe`).
+1. Open **KaizerHUD Studio** from your Start Menu / Desktop (or AppImage on Linux).
 2. Add HUD elements (`I` Image, `T` Text, `H` Player Head, `B` Status Bar, `X` XP Level, `N` Nameplate, `M` Minimap) or press **`F`** to open **HUD Forge** (95+ templates).
 3. *(Optional)* Use **File → Import Java HUD Pack…** to convert BetterHud / MythicHUD / HappyHUD / CustomNameplates packs.
 4. Click **Export (`Ctrl+E`)**, choose your **Geyser server** type (shared across HUD, GUI & J2B), and save `KaizerHUD_<namespace>.zip`.
@@ -63,17 +64,18 @@ See [J2B Pack Converter](J2B-Pack-Converter) for full details.
 
 | ไฟล์ | ใช้ทำอะไร | เอาไปวางที่ไหน |
 |---|---|---|
-| `KaizerHUD Studio_*_x64-setup.exe` | **ตัวติดตั้งโปรแกรมบน Windows** *(แนะนำ)* | ดับเบิลคลิกติดตั้งลงเครื่อง พร้อมสร้างไอคอน Desktop / Start Menu |
-| `kaizerhud-portable.exe` | **ตัวโปรแกรมแบบพกพา** *(ไม่ต้องติดตั้ง)* | ดับเบิลคลิกเปิดใช้งานได้ทันที |
-| `KaizerCore-1.0.8.jar` | **ปลั๊กอินหลักสำหรับ HUD + GUI + J2B** *(จำเป็นสำหรับเซิร์ฟเวอร์)* | โฟลเดอร์ `plugins/` ของเซิร์ฟเวอร์ (Paper / Purpur / Folia `1.21.x–26.x`) |
-| `KaizerExtension-1.0.3.jar` | **Geyser 2.12+ Extension สำหรับ J2B** *(เฟอร์นิเจอร์ 3D/Display, ModelEngine 4, Custom Elytra)* | `plugins/Geyser-Spigot/extensions/` *(หรือโฟลเดอร์ `extensions/` ของ Geyser)* |
+| `KaizerHUD-Studio_*_x64-setup.exe` | **ตัวติดตั้งโปรแกรมบน Windows** *(แนะนำ — อัปเดตในแอปอัตโนมัติ)* | ดับเบิลคลิกติดตั้งลงเครื่อง พร้อมสร้างไอคอน Desktop / Start Menu |
+| `KaizerCore-1.1.0.jar` | **ปลั๊กอินหลักสำหรับ HUD + GUI + Dialogue + J2B** *(จำเป็นสำหรับเซิร์ฟเกม)* | โฟลเดอร์ `plugins/` ของเซิร์ฟเวอร์ (Paper / Purpur / Folia `1.21.x–26.x`) |
+| `KaizerProxy-1.0.0.jar` | **ปลั๊กอินฝั่ง Velocity Proxy** *(เฉพาะเซิร์ฟที่รัน Geyser บน Velocity)* | โฟลเดอร์ `plugins/` ของ Velocity คู่กับ `Geyser-Velocity` |
+| `KaizerExtension-1.0.3.jar` | **Geyser 2.12+ Extension สำหรับ J2B** *(เฟอร์นิเจอร์ 3D/Display, BetterModel/ModelEngine, Custom Elytra)* | `plugins/Geyser-Spigot/extensions/` *(หรือ `plugins/Geyser-Velocity/extensions/` บน Velocity)* |
+| `KaizerHUD-Studio_*_amd64.AppImage` / `.deb` | **โปรแกรมสำหรับ Linux** *(AppImage รองรับอัปเดตในแอป)* | รันบน Linux (`chmod +x` สำหรับ AppImage หรือติดตั้ง `.deb`) |
 
 ### 2. ปลั๊กอินพื้นฐานที่เซิร์ฟเวอร์ควรมี
 
 - **จำเป็น:** **Paper / Purpur / Folia `1.21.x–26.x`** (Java 21+), [GeyserMC 2.12+](https://geysermc.org/) และ **Floodgate**
 - **แนะนำ:** [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/), [PacketEvents 2.14+](https://modrinth.com/plugin/packetevents)
 
-ดูรายละเอียดปลั๊กอินทั้งหมดได้ที่ [Plugin: KaizerCore](Plugin-KaizerCore) และ [Plugin: KaizerExtension](Plugin-KaizerExtension)
+ดูรายละเอียดปลั๊กอินทั้งหมดได้ที่ [Plugin: KaizerCore](Plugin-KaizerCore), [Plugin: KaizerProxy (Velocity)](Plugin-KaizerProxy) และ [Plugin: KaizerExtension](Plugin-KaizerExtension)
 
 ### 3. เริ่มใช้งานอย่างรวดเร็ว
 - **HUD Studio:** เพิ่ม Element (`I`, `T`, `H`, `B`, `X`, `N`, `M`) หรือกด `F` (HUD Forge) → กด `Ctrl+E` เลือกโฟลเดอร์ Geyser → วางลงเซิร์ฟแล้วรีสตาร์ต
