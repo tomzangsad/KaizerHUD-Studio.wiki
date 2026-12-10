@@ -28,8 +28,19 @@
 
 **You need:** KaizerHUD Studio, [Node.js 18+](https://nodejs.org) (no `npm install`), and an AI app that supports MCP.
 
-1. Open KaizerHUD Studio. On the title bar, click the **green MCP pill** → **Connect AI (MCP)…** → **Copy Config JSON**. This copies the exact path for your PC.
-2. Add it to your AI app:
+1. Open KaizerHUD Studio (HUD, GUI or DLG workspace). Click the **MCP** button at the top right of the title bar ①.
+
+   ![Where the MCP button is: top right of the title bar, next to the window buttons](https://raw.githubusercontent.com/wiki/tomzangsad/KaizerHUD-Studio/images/mcp/mcp-1-open-connect.png)
+
+2. The **Connect AI (MCP Live Bridge)** window opens:
+
+   ![Connect AI window: live status, config JSON and the Copy Config JSON button](https://raw.githubusercontent.com/wiki/tomzangsad/KaizerHUD-Studio/images/mcp/mcp-2-copy-config.png)
+
+   - ② **Live Bridge Active**: the app is ready, so AI edits will show live on the canvas.
+   - ③ **The config** for your PC. The path already points to the MCP server that the app installed, so you never type it yourself.
+   - ④ **Copy Config JSON**: click it, then paste the result into your AI app (next step). **Open MCP Folder** shows where the server files are.
+
+3. Add it to your AI app:
 
 | AI app | Where to put it |
 |---|---|
@@ -50,7 +61,7 @@
 }
 ```
 
-3. **Check it:** type *"Use kaizer-studio and run studio_status."* With the app open, it answers `live: true` and names the open workspace.
+4. **Check it:** type *"Use kaizer-studio and run studio_status."* With the app open, it answers `live: true` and names the open workspace.
 
 ### Starter templates (copy, fill in, send)
 
@@ -192,8 +203,19 @@ Without a style or purpose, the AI calls `gui_design_brief` first. It asks about
 
 **ต้องมี:** KaizerHUD Studio, [Node.js 18+](https://nodejs.org) (ไม่ต้อง `npm install`) และแอป AI ที่รองรับ MCP
 
-1. เปิด KaizerHUD Studio แล้วคลิก **ปุ่ม MCP สีเขียว** บนแถบชื่อหน้าต่าง → **Connect AI (MCP)…** → **Copy Config JSON** โปรแกรมจะ copy path ที่ถูกต้องของเครื่องคุณให้
-2. วางในแอป AI:
+1. เปิด KaizerHUD Studio (workspace HUD, GUI หรือ DLG) แล้วคลิกปุ่ม **MCP** มุมขวาบนของแถบชื่อหน้าต่าง ①
+
+   ![ปุ่ม MCP อยู่มุมขวาบนของแถบชื่อหน้าต่าง ข้างปุ่มย่อ/ปิดหน้าต่าง](https://raw.githubusercontent.com/wiki/tomzangsad/KaizerHUD-Studio/images/mcp/mcp-1-open-connect.png)
+
+2. หน้าต่าง **Connect AI (MCP Live Bridge)** จะเปิดขึ้นมา:
+
+   ![หน้าต่าง Connect AI: สถานะ live, config JSON และปุ่ม Copy Config JSON](https://raw.githubusercontent.com/wiki/tomzangsad/KaizerHUD-Studio/images/mcp/mcp-2-copy-config.png)
+
+   - ② **Live Bridge Active**: แอปพร้อมใช้งาน สิ่งที่ AI แก้จะขึ้นบน canvas ทันที
+   - ③ **Config ของเครื่องคุณ**: path ชี้ไปที่ MCP server ที่แอปติดตั้งไว้ให้แล้ว ไม่ต้องพิมพ์เอง
+   - ④ **Copy Config JSON**: กดแล้วนำไปวางในแอป AI (ขั้นถัดไป) ส่วนปุ่ม **Open MCP Folder** ใช้เปิดดูโฟลเดอร์ไฟล์ server
+
+3. วางในแอป AI:
 
 | แอป AI | วางตรงไหน |
 |---|---|
@@ -214,7 +236,7 @@ Without a style or purpose, the AI calls `gui_design_brief` first. It asks about
 }
 ```
 
-3. **ทดสอบ:** พิมพ์ *"ใช้ kaizer-studio รัน studio_status ให้หน่อย"* ถ้าเปิดแอปอยู่ จะตอบว่า `live: true` พร้อมบอก workspace ที่เปิดอยู่
+4. **ทดสอบ:** พิมพ์ *"ใช้ kaizer-studio รัน studio_status ให้หน่อย"* ถ้าเปิดแอปอยู่ จะตอบว่า `live: true` พร้อมบอก workspace ที่เปิดอยู่
 
 ### Template เริ่มต้น (copy แล้วเติมช่องว่างแล้วส่ง)
 
