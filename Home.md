@@ -18,7 +18,7 @@
 | Build clickable menus (shops, settings, warps) | [GUI Studio Guide](GUI-Studio-Guide) |
 | Write branching NPC dialogues | [Dialogue Studio Guide](Dialogue-Studio) |
 | Convert a Java resource pack to Bedrock | [J2B Pack Converter](J2B-Pack-Converter) |
-| Let an AI assistant build inside the app | [MCP & AI Assistants](MCP-AI-Assistants) |
+| Build menus & HUDs by chatting with an AI (Claude, Cursor…) | [MCP & AI Assistants](MCP-AI-Assistants) — setup + copy-paste starter templates |
 | Set up the server plugins | [KaizerCore](Plugin-KaizerCore) · [KaizerProxy (Velocity)](Plugin-KaizerProxy) · [KaizerExtension](Plugin-KaizerExtension) |
 | Fix a problem | [FAQ & Troubleshooting](FAQ-and-Troubleshooting) |
 
@@ -46,6 +46,11 @@ From **[GitHub Releases](https://github.com/tomzangsad/KaizerHUD-Studio/releases
 **J2B Pack Converter** — converts ItemsAdder / Nexo / Oraxen / CraftEngine / ModelEngine 4 / BetterModel 3.x Java packs into Bedrock `.mcpack` with BedrockHex colors, custom item tooltips, custom elytra, spears and furniture.
 → [J2B Pack Converter](J2B-Pack-Converter)
 
+### Build with AI
+
+Connect Claude, Cursor or any MCP app in 2 minutes. Then type *"make me a shop menu"*: the AI asks what style you want, draws a matching art kit and builds the page live in the studio. It also reviews the design score and checks a screenshot.
+→ [MCP & AI Assistants](MCP-AI-Assistants) (setup + starter templates)
+
 ### For Developers
 
 [Developer & Build Guide](Developer-and-Build-Guide) — fork, dev mode, tests, build `.exe`/`.jar` yourself. Source: [github.com/tomzangsad/KaizerHUD-Studio](https://github.com/tomzangsad/KaizerHUD-Studio)
@@ -63,7 +68,7 @@ From **[GitHub Releases](https://github.com/tomzangsad/KaizerHUD-Studio/releases
 | สร้างเมนูคลิกได้ (ร้านค้า ตั้งค่า วาร์ป) | [GUI Studio Guide](GUI-Studio-Guide) |
 | เขียนบทสนทนา NPC แยกเส้นทาง | [Dialogue Studio Guide](Dialogue-Studio) |
 | แปลง resource pack Java เป็น Bedrock | [J2B Pack Converter](J2B-Pack-Converter) |
-| ให้ AI ช่วยสร้างในแอป | [MCP & AI Assistants](MCP-AI-Assistants) |
+| สร้างเมนูและ HUD แค่คุยกับ AI (Claude, Cursor…) | [MCP & AI Assistants](MCP-AI-Assistants) — วิธีติดตั้ง + template เริ่มต้นให้ copy ไปใช้ |
 | ติดตั้งปลั๊กอินเซิร์ฟเวอร์ | [KaizerCore](Plugin-KaizerCore) · [KaizerProxy (Velocity)](Plugin-KaizerProxy) · [KaizerExtension](Plugin-KaizerExtension) |
 | แก้ปัญหา | [FAQ & Troubleshooting](FAQ-and-Troubleshooting) |
 
@@ -90,6 +95,11 @@ From **[GitHub Releases](https://github.com/tomzangsad/KaizerHUD-Studio/releases
 
 **J2B Pack Converter** — แปลง pack Java ของ ItemsAdder / Nexo / Oraxen / CraftEngine / ModelEngine 4 / BetterModel 3.x เป็น `.mcpack` ของ Bedrock พร้อมสี BedrockHex, tooltip ไอเทม, elytra, หอก และเฟอร์นิเจอร์
 → [J2B Pack Converter](J2B-Pack-Converter)
+
+### สร้างด้วย AI
+
+เชื่อม Claude, Cursor หรือแอป MCP อื่น ๆ ได้ใน 2 นาที แล้วพิมพ์ว่า *"ทำเมนูร้านค้าให้หน่อย"* AI จะถามว่าอยากได้สไตล์ไหน วาด art kit ให้เข้าชุด และสร้างหน้าให้สด ๆ ใน studio พร้อมตรวจคะแนนดีไซน์และดูภาพหน้าจอให้ด้วย
+→ [MCP & AI Assistants](MCP-AI-Assistants) (วิธีติดตั้ง + template เริ่มต้น)
 
 ### สำหรับนักพัฒนา
 
