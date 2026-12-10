@@ -6,7 +6,7 @@
 
 ## English
 
-**Tell an AI what you want and watch it build in KaizerHUD Studio.** The studio ships a built-in **MCP server** (`kaizer-studio-mcp`). Claude, Cursor and other [Model Context Protocol](https://modelcontextprotocol.io) apps can use it to make GUI menus, HUDs and dialogues **inside the app with you**. Every change shows up live on the canvas, and `Ctrl+Z` undoes it.
+**Tell an AI what you want and watch it build in KaizerHUD Studio.** The studio ships a built-in **MCP server** (`kaizer-studio-mcp`). **Claude**, **Google Antigravity**, **Gemini CLI** and other [Model Context Protocol](https://modelcontextprotocol.io) apps can use it to make GUI menus, HUDs and dialogues **inside the app with you**. Every change shows up live on the canvas, and `Ctrl+Z` undoes it.
 
 ### Why use it
 
@@ -35,8 +35,9 @@
 |---|---|
 | **Claude Desktop** | Settings → Developer → Edit Config (`%APPDATA%\Claude\claude_desktop_config.json` on Windows), paste the JSON, then restart Claude Desktop |
 | **Claude Code** | Run `claude mcp add kaizer-studio -s user -- node "<path from the dialog>/index.mjs"` once (or put the JSON in `.mcp.json`) |
-| **Cursor** | `~/.cursor/mcp.json` (all projects) or `.cursor/mcp.json` (one project) |
-| **Any other MCP app** | Its MCP settings, with the same JSON |
+| **Google Antigravity** | Agent panel → **…** → **MCP Servers** → **Manage MCP Servers** → **View raw config** (the **Copy Config File Path** button shows where it is; global file `~/.gemini/config/mcp_config.json`, or `.agents/mcp_config.json` for one workspace). Add the `kaizer-studio` entry inside `mcpServers` and save. |
+| **Gemini CLI** | Run `gemini mcp add -s user kaizer-studio node "<path from the dialog>/index.mjs"` once (or add the entry to `mcpServers` in `~/.gemini/settings.json`), then type `/mcp` to check |
+| **Cursor and other MCP apps** | Their MCP settings, with the same JSON (Cursor: `~/.cursor/mcp.json`) |
 
 ```json
 {
@@ -113,7 +114,7 @@ Validate the project, then push a Live Sync draft so testers can open it in game
 
 The server also ships prompts. In **Claude Code**, type `/` and pick:
 `/mcp__kaizer-studio__build_menu`, `review_menu`, `redesign_polish`, `build_hud_theme`, `vip_section`.
-In **Claude Desktop**, find them under the **+** button with the kaizer-studio server.
+In **Claude Desktop**, find them under the **+** button with the kaizer-studio server. In **Gemini CLI** they are slash commands too (type `/` and look for `build_menu`).
 If you leave the style empty, the AI asks you first.
 
 ### The AI asks before it builds
@@ -160,7 +161,7 @@ Without a style or purpose, the AI calls `gui_design_brief` first. It asks about
 
 | Problem | Fix |
 |---|---|
-| The AI app does not show kaizer-studio | Check that the path in the JSON is the one from the Connect AI dialog, then restart the AI app. Run `node -v`: it must be 18 or newer. |
+| The AI app does not show kaizer-studio | Check that the path in the JSON is the one from the Connect AI dialog, then restart the AI app (Antigravity: refresh in Manage MCP Servers; Gemini CLI: `/mcp`). Run `node -v`: it must be 18 or newer. |
 | `studio_status` says `live: false` | Open KaizerHUD Studio (any workspace). Offline mode still works on saved projects. |
 | No form appears | Your AI app does not support MCP forms yet, so the AI asks in chat instead. |
 | The AI builds without asking | Say *"ask me with gui_design_brief first"*. |
@@ -169,7 +170,7 @@ Without a style or purpose, the AI calls `gui_design_brief` first. It asks about
 
 ## ภาษาไทย
 
-**บอก AI ว่าอยากได้อะไร แล้วดูมันสร้างให้ใน KaizerHUD Studio ได้เลย** โปรแกรมมี **MCP server** ในตัว (`kaizer-studio-mcp`) ให้ Claude, Cursor และแอป AI อื่นที่รองรับ [Model Context Protocol](https://modelcontextprotocol.io) ใช้สร้างเมนู GUI, HUD และบทสนทนา NPC **ในแอปไปพร้อมกับคุณ** ทุกการแก้จะขึ้นบน canvas ทันที และกด `Ctrl+Z` ย้อนได้
+**บอก AI ว่าอยากได้อะไร แล้วดูมันสร้างให้ใน KaizerHUD Studio ได้เลย** โปรแกรมมี **MCP server** ในตัว (`kaizer-studio-mcp`) ให้ **Claude**, **Google Antigravity**, **Gemini CLI** และแอป AI อื่นที่รองรับ [Model Context Protocol](https://modelcontextprotocol.io) ใช้สร้างเมนู GUI, HUD และบทสนทนา NPC **ในแอปไปพร้อมกับคุณ** ทุกการแก้จะขึ้นบน canvas ทันที และกด `Ctrl+Z` ย้อนได้
 
 ### ทำไมต้องลอง
 
@@ -198,8 +199,9 @@ Without a style or purpose, the AI calls `gui_design_brief` first. It asks about
 |---|---|
 | **Claude Desktop** | Settings → Developer → Edit Config (บน Windows คือ `%APPDATA%\Claude\claude_desktop_config.json`) วาง JSON แล้วปิดเปิด Claude Desktop ใหม่ |
 | **Claude Code** | รัน `claude mcp add kaizer-studio -s user -- node "<path จากหน้าต่าง Connect AI>/index.mjs"` ครั้งเดียว (หรือวาง JSON ใน `.mcp.json`) |
-| **Cursor** | `~/.cursor/mcp.json` (ทุกโปรเจกต์) หรือ `.cursor/mcp.json` (เฉพาะโปรเจกต์) |
-| **แอป MCP อื่น ๆ** | ในหน้าตั้งค่า MCP ของแอปนั้น ใช้ JSON เดียวกัน |
+| **Google Antigravity** | แผง Agent → **…** → **MCP Servers** → **Manage MCP Servers** → **View raw config** (ปุ่ม **Copy Config File Path** บอกว่าไฟล์อยู่ไหน ไฟล์ส่วนกลางคือ `~/.gemini/config/mcp_config.json` หรือใช้ `.agents/mcp_config.json` เฉพาะ workspace) เพิ่ม `kaizer-studio` ไว้ใน `mcpServers` แล้วบันทึก |
+| **Gemini CLI** | รัน `gemini mcp add -s user kaizer-studio node "<path จากหน้าต่าง Connect AI>/index.mjs"` ครั้งเดียว (หรือเพิ่มใน `mcpServers` ของ `~/.gemini/settings.json`) แล้วพิมพ์ `/mcp` เพื่อเช็ก |
+| **Cursor และแอป MCP อื่น ๆ** | ในหน้าตั้งค่า MCP ของแอปนั้น ใช้ JSON เดียวกัน (Cursor: `~/.cursor/mcp.json`) |
 
 ```json
 {
@@ -276,7 +278,7 @@ validate โปรเจกต์ แล้วส่ง draft ผ่าน Live 
 
 server มี prompt ให้เลือกใช้ด้วย ใน **Claude Code** พิมพ์ `/` แล้วเลือก
 `/mcp__kaizer-studio__build_menu`, `review_menu`, `redesign_polish`, `build_hud_theme`, `vip_section`
-ใน **Claude Desktop** ดูได้ที่ปุ่ม **+** ใต้ server kaizer-studio
+ใน **Claude Desktop** ดูได้ที่ปุ่ม **+** ใต้ server kaizer-studio ส่วนใน **Gemini CLI** ก็เป็นคำสั่ง slash เหมือนกัน (พิมพ์ `/` แล้วหา `build_menu`)
 ถ้าไม่ใส่สไตล์ AI จะถามคุณก่อน
 
 ### AI ถามก่อนสร้าง
@@ -323,7 +325,7 @@ server มี prompt ให้เลือกใช้ด้วย ใน **Clau
 
 | อาการ | วิธีแก้ |
 |---|---|
-| แอป AI ไม่เห็น kaizer-studio | เช็กว่า path ใน JSON ตรงกับที่ได้จากหน้าต่าง Connect AI แล้วปิดเปิดแอป AI ใหม่ จากนั้นรัน `node -v` ต้องได้ 18 ขึ้นไป |
+| แอป AI ไม่เห็น kaizer-studio | เช็กว่า path ใน JSON ตรงกับที่ได้จากหน้าต่าง Connect AI แล้วปิดเปิดแอป AI ใหม่ (Antigravity: กด refresh ใน Manage MCP Servers, Gemini CLI: พิมพ์ `/mcp`) จากนั้นรัน `node -v` ต้องได้ 18 ขึ้นไป |
 | `studio_status` ตอบ `live: false` | เปิด KaizerHUD Studio (workspace ไหนก็ได้) ถ้าไม่เปิดแอป โหมด offline ก็ยังแก้โปรเจกต์ที่บันทึกไว้ได้ |
 | ไม่มีฟอร์มขึ้น | แอป AI ยังไม่รองรับฟอร์มของ MCP จึงเปลี่ยนเป็นถามในแชทแทน |
 | AI สร้างเลยโดยไม่ถาม | พิมพ์ว่า *"ถามฉันด้วย gui_design_brief ก่อน"* |
