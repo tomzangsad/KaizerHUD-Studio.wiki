@@ -6,10 +6,11 @@
 
 ## English
 
-**KaizerCore** (`1.1.1+`) is the single all-in-one server plugin for **KaizerHUD Studio** (Paper / Purpur / Folia `1.21.x–26.x`, Java 21+).
+**KaizerCore** (`1.1.2+`) is the single all-in-one server plugin for **KaizerHUD Studio** (Paper / Purpur / Folia `1.21.x–26.x`, Java 21+).
 
 ### Features
-- **Real Mouse Java Menus (1.21.6+) & Bedrock Dynamic HUD (`java.real-mouse`, `bedrock.dynamic-hud`):** Opens native Java Dialog windows with a real cursor and zero-flicker Bedrock Dynamic HUD overlays (Windows & Mobile touch) with in-place tab switching, inline pixel controls (remembered across rejoin/respawn), RGB hex gradients, hover tooltips, auto-hidden KaizerHUD/minimap while open, and automatic Hologram fallback for older Java clients.
+- **Addon System (`plugins/KaizerCore/addons/*.jar`) & Optional Skript Bridge:** Drop in custom Java Addons (`kz.kaizercore.api.addon`) with zero-restart hot-reload (`/kcore addons`) or wire live UI logic via [Skript](Addons-and-Skript) (`softdepend: [Skript]`, zero overhead when absent) — works across both Java and Bedrock.
+- **Real Mouse Java Menus (1.21.6+) & Bedrock Dynamic HUD (`java.real-mouse`, `bedrock.dynamic-hud`):** Opens native Java Dialog windows with a real cursor and zero-flicker Bedrock Dynamic HUD overlays (Windows & Mobile touch) with auto-hidden 9-slot hotbar, translucent backdrop (`alpha: 0.52`), multi-line RGB tooltips, crisp Thai/thin-script rendering, in-place tab switching, inline pixel controls (remembered across rejoin/respawn), and automatic Hologram fallback for older Java clients.
 - **Live Kaizer Market (`/market`) & 3D Icon Fonts (`CustomIconIndex`):** Built-in **zAuctionHouse v4** integration (`AuctionHook`) with live search, categories, sorting, pagination, native sell prompt (`+ SELL`), and 3D purchase confirmation (`market_confirm`), plus automatic `18×18` / `38×38` Java custom 2D/3D and vanilla 3D icon font sheets synced to **CraftEngine, ItemsAdder, Nexo, and Oraxen**.
 - **HUD Studio & Minimap:** Hidden Title Multi-Bank Bedrock HUD (~2,000 bytes), per-token PlaceholderAPI fallback + **MiniMessage** color tags (`<gray>`, `<#RRGGBB>`, `<gradient:...>`) in PAPI values, live Java/Bedrock Minimap (16-direction arrow, Nether cave mode, EssentialsX/CMI/HuskHomes home pins).
 - **GUI Studio, Dialogue Studio & KaizerLive Sync:** Hologram cursor menus (`TextDisplay`), Bedrock server forms, RPG NPC dialogues (`/kcore dlg`), World Map with pan/zoom, cooldowns/limits, and `/kcore link` live push/pull.
@@ -22,6 +23,7 @@
 
 ### Commands & Permissions
 - `/kcore open <menu> [player]`, `close`, `list`, `reload`, `fov <deg>`, `speed <x>`, `mousetest [small|medium|large]` (`/kui` alias works too)
+- `/kcore addons <list|info <id>|reload [id]>` — manage Java Addon JARs & check Skript bridge status
 - `/kcore dlg start <id> [page] [player]` · `stop [player]` · `list` · `reload`
 - `/kcore hud [toggle|reload|status]` (`/kzbos` alias works too)
 - `/kcore minimap [on|off|status]`
@@ -34,10 +36,11 @@
 
 ## ภาษาไทย
 
-**KaizerCore** (`1.1.1+`) คือปลั๊กอินเซิร์ฟเวอร์ครบวงจรตัวเดียวสำหรับ **KaizerHUD Studio** (Paper / Purpur / Folia `1.21.x–26.x`, Java 21+)
+**KaizerCore** (`1.1.2+`) คือปลั๊กอินเซิร์ฟเวอร์ครบวงจรตัวเดียวสำหรับ **KaizerHUD Studio** (Paper / Purpur / Folia `1.21.x–26.x`, Java 21+)
 
 ### ความสามารถหลัก
-- **เมนูเมาส์จริง Java (1.21.6+) และ Bedrock Dynamic HUD (`java.real-mouse`, `bedrock.dynamic-hud`):** เปิดหน้าต่าง Java Dialog พร้อมเมาส์จริง และหน้าต่าง Bedrock Dynamic HUD แบบไม่กระพริบ (ทั้ง Windows และมือถือ) สลับแท็บได้ทันที ตัวควบคุมแบบพิกเซลจำค่าข้ามการเข้าเกมได้ ไล่สี RGB Hex ซ่อน HUD/Minimap อัตโนมัติตอนเปิดเมนู และตกกลับไปเป็นโฮโลแกรมอัตโนมัติบน Java รุ่นเก่า
+- **ระบบ Addon (`plugins/KaizerCore/addons/*.jar`) และเชื่อม Skript อัตโนมัติ:** นำไฟล์ Addon `.jar` มาวางเพิ่มระบบเกมพร้อม Hot-Reload (`/kcore addons`) หรือเขียนสคริปต์ `.sk` ด้วย [Skript](Addons-and-Skript) (`softdepend: [Skript]` ไม่ลงไม่กินเครื่อง) ทำงานได้ทั้ง Java และ Bedrock
+- **เมนูเมาส์จริง Java (1.21.6+) และ Bedrock Dynamic HUD (`java.real-mouse`, `bedrock.dynamic-hud`):** เปิดหน้าต่าง Java Dialog พร้อมเมาส์จริง และหน้าต่าง Bedrock Dynamic HUD แบบไม่กระพริบ (ทั้ง Windows และมือถือ) ซ่อน Hotbar 9 ช่องอัตโนมัติ พื้นหลังดำโปร่งแสง Tooltip หลายบรรทัดไล่สี RGB ฟอนต์ไทยคมชัด สลับแท็บได้ทันที ตัวควบคุมแบบพิกเซลจำค่าข้ามการเข้าเกมได้ และตกกลับไปเป็นโฮโลแกรมอัตโนมัติบน Java รุ่นเก่า
 - **ตลาดผู้เล่นจริง Kaizer Market (`/market`) และฟอนต์ไอคอน 3D (`CustomIconIndex`):** เชื่อม **zAuctionHouse v4** ครบระบบ (ค้นหา แยกหมวด เรียงลำดับ หน้ายืนยันการซื้อ `market_confirm` ลงขาย `+ SELL` ไม่เด้งหน้ากล่องเดิม) พร้อมสร้างชีตฟอนต์ไอคอน `18×18` / `38×38` ฝั่ง Java อัตโนมัติรองรับทั้ง **CraftEngine, ItemsAdder, Nexo และ Oraxen**
 - **HUD Studio + มินิแมพ / World Map** ทั้งฝั่ง Java และ Bedrock พร้อมรองรับ **MiniMessage** ในค่า PAPI และ fallback ทีละ token กัน placeholder พัง
 - **GUI Studio, Dialogue Studio (`/kcore dlg`) + KaizerLive Sync** (`/kcore link`)
@@ -48,6 +51,7 @@
 
 ### คำสั่งหลัก
 - `/kcore open|close|list|reload|fov|speed|mousetest` (`/kui` ยังใช้ได้)
+- `/kcore addons <list|info <id>|reload [id]>` — จัดการ Java Addon และดูสถานะ Skript
 - `/kcore dlg start <id> [page] [player]` · `stop [player]` · `list` · `reload`
 - `/kcore hud [toggle|reload|status]` (`/kzbos` ยังใช้ได้)
 - `/kcore minimap [on|off|status]`

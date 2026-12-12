@@ -8,8 +8,8 @@
 
 Design interactive **mouse-driven menus** once in **GUI Studio** (switch using the **GUI** tab on the top bar or **File → Switch to GUI Studio**) and export for **both Java and Bedrock**:
 
-- **Java (`KaizerCore 1.1.1+`):** Choose per page between **Real mouse** (Minecraft `1.21.6+` native Dialog window with a real cursor, blurred background, 4× crisp static layers, inline pixel controls, and 3D custom/vanilla icons — falls back to Hologram automatically on older clients) or **Hologram** (`TextDisplay` floating panels + PacketEvents camera-locked cursor).
-- **Bedrock (`KaizerCore 1.1.1+`):** Real mouse pages render as **Bedrock Dynamic HUD** overlays (zero-flicker Windows & Mobile touch UI with in-place tab switching, RGB hex gradients, hover tooltips, and auto-hidden HUD/minimap); Hologram pages render via `ui/server_form.json` `SimpleForm`.
+- **Java (`KaizerCore 1.1.2+`):** Choose per page between **Real mouse** (Minecraft `1.21.6+` native Dialog window with a real cursor, blurred background, 4× crisp static layers, inline pixel controls, and 3D custom/vanilla icons — falls back to Hologram automatically on older clients) or **Hologram** (`TextDisplay` floating panels + PacketEvents camera-locked cursor).
+- **Bedrock (`KaizerCore 1.1.2+`):** Real mouse pages render as **Bedrock Dynamic HUD** overlays (zero-flicker Windows & Mobile touch UI with auto-hidden 9-slot hotbar, translucent backdrop, customizable 9-slice multi-line tooltips, crisp Thai/thin-script rendering, in-place tab switching, and RGB hex gradients); Hologram pages render via `ui/server_form.json` `SimpleForm`.
 
 ---
 
@@ -42,6 +42,7 @@ Add one or more actions per button (supports PlaceholderAPI placeholders):
 - `sound:<id>[;vol;pitch]` — plays sound effect
 - `server:<name>` — transfers player across BungeeCord / Velocity proxy
 - `playertime:day|noon|sunset|night|midnight|reset` · `playerweather:clear|rain|reset` — per-player time/weather
+- `sk:<name>[:<arg>]` · `<addon_prefix>:<sub>[:<arg>]` — trigger custom [Skript or Java Addon](Addons-and-Skript) logic (Java + Bedrock)
 
 ### 4. Ready-Made Templates (`M`), Smart Blocks & Motion Animations
 
@@ -49,9 +50,11 @@ Add one or more actions per button (supports PlaceholderAPI placeholders):
 - **Smart Blocks (Live Preview):** Product Grid, Settings Card, Sidebar / Tabs, Header Bar, Shop Item Card, and **Confirm Page** (Buy/Sell or Yes/No).
 - **Motion Animations:** Attach `open`, `intro`, `loop`, `hover`, and `press` keyframe animations to menus and elements, and test everything interactively with **Preview (`P`)**.
 
-### 5. Export (`Ctrl+E`)
+### 5. Import / Download JSON Projects & Export (`Ctrl+E`)
 
-Select your Java resource pack host (`CraftEngine`, `ItemsAdder`, `Nexo`, `Oraxen`, or standalone `zip`) and export:
+- **Share & Reuse Projects:** Use **`File → Download JSON Project`** to export a `.json` project file, or click **`Import .json…`** inside **Open GUI Project** (`Ctrl+O`) / **`File → Import JSON Project…`** to open any shared `.json` template or addon UI project.
+- **Bedrock Tooltip Style Picker (in Export):** Choose from **5 built-in 9-slice tooltip designs** (**Kaizer Slate**, **Amethyst**, **Emerald**, **Crimson**, **Frosted**) with live preview, or upload your own **Custom PNG** 9-slice tooltip frame.
+- Select your Java resource pack host (`CraftEngine`, `ItemsAdder`, `Nexo`, `Oraxen`, or standalone `zip`) and export:
 - `plugins/KaizerCore/gui/<namespace>/menus/<id>.yml` + `studio.yml`
 - `plugins/Geyser-Spigot/packs/KaizerUI_<namespace>.mcpack` *(or Velocity/BungeeCord pack folder)*
 - Java resource pack files placed into the selected plugin structure
@@ -63,8 +66,8 @@ Select your Java resource pack host (`CraftEngine`, `ItemsAdder`, `Nexo`, `Oraxe
 
 ออกแบบเมนูแบบใช้เมาส์คลิกครั้งเดียวใน **GUI Studio** (กดสลับตรงแถบ **GUI** ด้านบน หรือเมนู **File → Switch to GUI Studio**) แล้วใช้งานได้ทั้ง **Java และ Bedrock**:
 
-- **ฝั่ง Java (`KaizerCore 1.1.1+`):** เลือกได้ต่อหน้าเมนูระหว่าง **Real mouse** (หน้าต่าง Dialog ของ Minecraft `1.21.6+` เมาส์จริง ฉากหลังเบลอ ภาพนิ่ง 4× ตัวควบคุมพิกเซล และไอคอน 3D — ตกกลับไปเป็นโฮโลแกรมอัตโนมัติบนเวอร์ชันเก่า) หรือ **Hologram** (`TextDisplay` ลอยพร้อมเคอร์เซอร์เมาส์)
-- **ฝั่ง Bedrock (`KaizerCore 1.1.1+`):** หน้าโหมด Real mouse แสดงผลเป็น **Bedrock Dynamic HUD** แบบไม่กระพริบทั้ง Windows และมือถือ (สลับแท็บสด ไล่สี RGB Hex มี Tooltip ซ่อน HUD/Minimap อัตโนมัติ) ส่วนโหมด Hologram แสดงผ่าน `ui/server_form.json` `SimpleForm`
+- **ฝั่ง Java (`KaizerCore 1.1.2+`):** เลือกได้ต่อหน้าเมนูระหว่าง **Real mouse** (หน้าต่าง Dialog ของ Minecraft `1.21.6+` เมาส์จริง ฉากหลังเบลอ ภาพนิ่ง 4× ตัวควบคุมพิกเซล และไอคอน 3D — ตกกลับไปเป็นโฮโลแกรมอัตโนมัติบนเวอร์ชันเก่า) หรือ **Hologram** (`TextDisplay` ลอยพร้อมเคอร์เซอร์เมาส์)
+- **ฝั่ง Bedrock (`KaizerCore 1.1.2+`):** หน้าโหมด Real mouse แสดงผลเป็น **Bedrock Dynamic HUD** แบบไม่กระพริบทั้ง Windows และมือถือ (ซ่อน Hotbar 9 ช่องอัตโนมัติ พื้นหลังดำโปร่งแสง Tooltip หลายบรรทัดพร้อมกรอบ 9-slice ฟอนต์ไทยคมชัด สลับแท็บสด ไล่สี RGB Hex) ส่วนโหมด Hologram แสดงผ่าน `ui/server_form.json` `SimpleForm`
 
 ---
 
@@ -97,6 +100,7 @@ Select your Java resource pack host (`CraftEngine`, `ItemsAdder`, `Nexo`, `Oraxe
 - `sound:<id>[;vol;pitch]` — เล่นเสียงเอฟเฟกต์
 - `server:<ชื่อเซิร์ฟ>` — ย้ายผู้เล่นข้ามเซิร์ฟเวอร์ (BungeeCord / Velocity)
 - `playertime:day|noon|sunset|night|midnight|reset` · `playerweather:clear|rain|reset` — เปลี่ยนเวลา/อากาศเฉพาะผู้เล่นคนนั้น
+- `sk:<name>[:<arg>]` · `<addon_prefix>:<sub>[:<arg>]` — เรียกทำงาน [Skript หรือ Java Addon](Addons-and-Skript) ได้ทั้ง Java และ Bedrock
 
 ### 4. เทมเพลตพร้อมใช้ (`M`), Smart Blocks และ Motion Animation
 
@@ -104,9 +108,11 @@ Select your Java resource pack host (`CraftEngine`, `ItemsAdder`, `Nexo`, `Oraxe
 - **Smart Blocks (มีพรีวิวสด):** Product Grid, Settings Card, Sidebar / Tabs, Header Bar, Shop Item Card, และ **Confirm Page** (ซื้อ/ขาย หรือ Yes/No)
 - **Motion Animations:** ตั้งค่าแอนิเมชันตอนเปิดเมนู (`open`, `intro`), วนลูป (`loop`), ชี้เมาส์ (`hover`) และกดปุ่ม (`press`) พร้อมกด **`P`** เข้าโหมด Preview ทดสอบจริงในโปรแกรม
 
-### 5. Export (`Ctrl+E`)
+### 5. Import / Download โปรเจกต์ JSON และ Export (`Ctrl+E`)
 
-เลือกปลายทาง Resource Pack ฝั่ง Java (`CraftEngine`, `ItemsAdder`, `Nexo`, `Oraxen`, หรือ zip แยก) แล้ว Export จะได้:
+- **แชร์และนำเข้าโปรเจกต์:** ใช้ **`File → Download JSON Project`** เพื่อโหลดไฟล์ `.json` ออกมาแจก/แบ็กอัป หรือกดปุ่ม **`Import .json…`** ในหน้า **Open GUI Project** (`Ctrl+O`) / **`File → Import JSON Project…`** เพื่อนำเข้าไฟล์ `.json` จาก Addon หรือเทมเพลตอื่นมาแก้ต่อได้ทันที
+- **ตัวเลือกดีไซน์กรอบ Tooltip ฝั่ง Bedrock (หน้า Export):** เลือกกรอบ Tooltip 9-slice ได้ **5 ธีมในตัว** (**Kaizer Slate**, **Amethyst**, **Emerald**, **Crimson**, **Frosted**) พร้อมพรีวิวสด หรืออัปโหลดรูป **Custom PNG** ของตัวเองได้
+- เลือกปลายทาง Resource Pack ฝั่ง Java (`CraftEngine`, `ItemsAdder`, `Nexo`, `Oraxen`, หรือ zip แยก) แล้ว Export จะได้:
 - `plugins/KaizerCore/gui/<namespace>/menus/<id>.yml` + `studio.yml`
 - `plugins/Geyser-Spigot/packs/KaizerUI_<namespace>.mcpack` *(หรือโฟลเดอร์ Geyser บน Velocity/BungeeCord)*
 - ไฟล์ Resource Pack ฝั่ง Java ตามปลั๊กอินที่เลือก
