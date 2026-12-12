@@ -16,7 +16,7 @@ Download ready-to-use files directly from **[GitHub Releases](https://github.com
 | File | Needed For | Where It Goes |
 |---|---|---|
 | `KaizerHUD-Studio_*_x64-setup.exe` | **Windows Installer** *(recommended — In-App Auto-Updater)* | Run to install on Windows with Start Menu & Desktop shortcuts |
-| `KaizerCore-1.1.0.jar` | **HUD Studio + GUI Studio + Dialogue + J2B Server Features** *(required on backend)* | Server `plugins/` folder (Paper / Purpur / Folia `1.21.x–26.x`) |
+| `KaizerCore-1.1.1.jar` | **HUD Studio + GUI Studio + Dialogue + J2B Server Features** *(required on backend)* | Server `plugins/` folder (Paper / Purpur / Folia `1.21.x–26.x`) |
 | `KaizerProxy-1.0.0.jar` | **Velocity Proxy Bridge** *(only if Geyser runs on Velocity)* | Velocity `plugins/` folder next to `Geyser-Velocity` |
 | `KaizerExtension-1.0.3.jar` | **J2B Geyser 2.12+ Extension** *(for 3D Furniture/Displays, BetterModel/ModelEngine & Custom 2D/3D Elytra)* | `plugins/Geyser-Spigot/extensions/` *(or Velocity `plugins/Geyser-Velocity/extensions/`)* |
 | `KaizerHUD-Studio_*_amd64.AppImage` / `.deb` | **Linux Desktop App** *(AppImage supports In-App Auto-Updater)* | Run on Linux (`chmod +x` for AppImage, or `dpkg -i` for `.deb`) |
@@ -65,7 +65,7 @@ See [J2B Pack Converter](J2B-Pack-Converter) for full details.
 | ไฟล์ | ใช้ทำอะไร | เอาไปวางที่ไหน |
 |---|---|---|
 | `KaizerHUD-Studio_*_x64-setup.exe` | **ตัวติดตั้งโปรแกรมบน Windows** *(แนะนำ — อัปเดตในแอปอัตโนมัติ)* | ดับเบิลคลิกติดตั้งลงเครื่อง พร้อมสร้างไอคอน Desktop / Start Menu |
-| `KaizerCore-1.1.0.jar` | **ปลั๊กอินหลักสำหรับ HUD + GUI + Dialogue + J2B** *(จำเป็นสำหรับเซิร์ฟเกม)* | โฟลเดอร์ `plugins/` ของเซิร์ฟเวอร์ (Paper / Purpur / Folia `1.21.x–26.x`) |
+| `KaizerCore-1.1.1.jar` | **ปลั๊กอินหลักสำหรับ HUD + GUI + Dialogue + J2B** *(จำเป็นสำหรับเซิร์ฟเกม)* | โฟลเดอร์ `plugins/` ของเซิร์ฟเวอร์ (Paper / Purpur / Folia `1.21.x–26.x`) |
 | `KaizerProxy-1.0.0.jar` | **ปลั๊กอินฝั่ง Velocity Proxy** *(เฉพาะเซิร์ฟที่รัน Geyser บน Velocity)* | โฟลเดอร์ `plugins/` ของ Velocity คู่กับ `Geyser-Velocity` |
 | `KaizerExtension-1.0.3.jar` | **Geyser 2.12+ Extension สำหรับ J2B** *(เฟอร์นิเจอร์ 3D/Display, BetterModel/ModelEngine, Custom Elytra)* | `plugins/Geyser-Spigot/extensions/` *(หรือ `plugins/Geyser-Velocity/extensions/` บน Velocity)* |
 | `KaizerHUD-Studio_*_amd64.AppImage` / `.deb` | **โปรแกรมสำหรับ Linux** *(AppImage รองรับอัปเดตในแอป)* | รันบน Linux (`chmod +x` สำหรับ AppImage หรือติดตั้ง `.deb`) |

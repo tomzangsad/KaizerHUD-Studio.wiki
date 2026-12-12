@@ -25,7 +25,7 @@ When **Geyser** runs on a **Velocity proxy** instead of on the Paper/Purpur/Foli
 | **Velocity Proxy (`plugins/`)** | `Geyser-Velocity.jar`, `floodgate-velocity.jar`, **`KaizerProxy-1.0.0.jar`** |
 | **Velocity Proxy (`plugins/Geyser-Velocity/extensions/`)** | **`KaizerExtension-1.0.3.jar`** *(for 3D Displays, Elytras, BetterModel/ModelEngine)* |
 | **Velocity Proxy (`plugins/Geyser-Velocity/packs/` & `custom_mappings/`)** | Bedrock `.mcpack` files (HUD, GUI, DLG, `kaizerj2b.mcpack`) & Geyser V2 `custom_mappings/*.json` |
-| **Every Paper / Purpur / Folia Backend (`plugins/`)** | **`KaizerCore-1.1.0.jar`**, `floodgate-spigot.jar` *(with the proxy's `key.pem`)*, `PacketEvents 2.14+`, `PlaceholderAPI` |
+| **Every Paper / Purpur / Folia Backend (`plugins/`)** | **`KaizerCore-1.1.1.jar`**, `floodgate-spigot.jar` *(with the proxy's `key.pem`)*, `PacketEvents 2.14+`, `PlaceholderAPI` |
 | **Every Backend (`plugins/KaizerCore/packs/`)** | Copy of **`kaizerj2b.mcpack`** *(J2B export for Velocity includes this automatically so `KaizerCore` can read `kaizer_tooltips.json`, `kaizer_elytras.json`, and `kaizer_models.json`)* |
 | **Every Backend (`plugins/KaizerCore/`)** | `bedrockhex.json`, `hud/hud.yml`, `gui/`, `dialogues/` |
 
@@ -81,7 +81,7 @@ bedrock:
 | **Velocity Proxy (`plugins/`)** | `Geyser-Velocity.jar`, `floodgate-velocity.jar`, **`KaizerProxy-1.0.0.jar`** |
 | **Velocity Proxy (`plugins/Geyser-Velocity/extensions/`)** | **`KaizerExtension-1.0.3.jar`** *(สำหรับ 3D Display, Elytra, BetterModel/ModelEngine)* |
 | **Velocity Proxy (`plugins/Geyser-Velocity/packs/` & `custom_mappings/`)** | ไฟล์ `.mcpack` ทั้งหมด (HUD, GUI, DLG, `kaizerj2b.mcpack`) และ `custom_mappings/*.json` |
-| **ทุกเซิร์ฟ Paper / Purpur / Folia (`plugins/`)** | **`KaizerCore-1.1.0.jar`**, `floodgate-spigot.jar` *(ใส่ `key.pem` จาก proxy)*, `PacketEvents 2.14+`, `PlaceholderAPI` |
+| **ทุกเซิร์ฟ Paper / Purpur / Folia (`plugins/`)** | **`KaizerCore-1.1.1.jar`**, `floodgate-spigot.jar` *(ใส่ `key.pem` จาก proxy)*, `PacketEvents 2.14+`, `PlaceholderAPI` |
 | **ทุกเซิร์ฟ Backend (`plugins/KaizerCore/packs/`)** | สำเนา **`kaizerj2b.mcpack`** *(เวลา Export จาก J2B โดยเลือกแพลตฟอร์ม Velocity ระบบจะใส่ไฟล์นี้ให้ใน zip อัตโนมัติ เพื่อให้ KaizerCore อ่าน manifest ของ Tooltip / Elytra / Model)* |
 | **ทุกเซิร์ฟ Backend (`plugins/KaizerCore/`)** | `bedrockhex.json`, `hud/hud.yml`, `gui/`, `dialogues/` |
 

@@ -137,7 +137,7 @@ Without a style or purpose, the AI calls `gui_design_brief` first. It asks about
 - **No repeats:** things you already said are not asked again.
 - **Skip:** say *"just build it"* to skip the questions.
 
-> The design brief, the form and the `bedrock_ore` style come in the release after v1.2.0.
+> Included since **v1.2.1** (MCP server `2.2.0`).
 
 ### Tips for great results
 
@@ -312,7 +312,7 @@ server มี prompt ให้เลือกใช้ด้วย ใน **Clau
 - **ไม่ถามซ้ำ:** สิ่งที่บอกไว้แล้วจะไม่ถามอีก
 - **ข้ามได้:** พิมพ์ *"สร้างเลย"* เพื่อข้ามคำถาม
 
-> ขั้นตอนถามก่อนสร้าง ฟอร์ม และสไตล์ `bedrock_ore` มาในเวอร์ชันถัดจาก v1.2.0
+> พร้อมใช้งานแล้วตั้งแต่ **v1.2.1** (MCP server `2.2.0`)
 
 ### เคล็ดลับให้ได้ผลดี
 

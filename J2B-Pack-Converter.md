@@ -67,10 +67,10 @@ Notes: players in **Creative** mode see the plain tooltip (their items are never
    - `kaizerj2b.mcpack` → `plugins/Geyser-Spigot/packs/`
    - `geyser_item_mappings.json` (and block mappings if present) → `plugins/Geyser-Spigot/custom_mappings/`
    - `plugins/KaizerCore/bedrockhex.json` → `plugins/KaizerCore/`
-   - Install **`KaizerCore-1.1.0.jar`** in `plugins/` (recommended: PacketEvents 2.14+) and **`KaizerExtension-1.0.3.jar`** in `plugins/Geyser-Spigot/extensions/`, then restart.
+   - Install **`KaizerCore-1.1.1.jar`** in `plugins/` (recommended: PacketEvents 2.14+) and **`KaizerExtension-1.0.3.jar`** in `plugins/Geyser-Spigot/extensions/`, then restart.
 3. **Velocity Proxy (`Geyser-Velocity`):**
    - On **Velocity**: put `kaizerj2b.mcpack` in `plugins/Geyser-Velocity/packs/`, mappings in `custom_mappings/`, **`KaizerProxy-1.0.0.jar`** in Velocity `plugins/`, **`KaizerExtension-1.0.3.jar`** in `plugins/Geyser-Velocity/extensions/`, and set **`send-floodgate-data: true`** in `plugins/floodgate/config.yml`.
-   - On **every backend**: put **`KaizerCore-1.1.0.jar`** + `floodgate-spigot.jar` in `plugins/`, copy **`plugins/floodgate/key.pem`** from Velocity into each backend's `plugins/floodgate/`, copy `bedrockhex.json` to `plugins/KaizerCore/`, and copy `kaizerj2b.mcpack` to **`plugins/KaizerCore/packs/`** (included automatically in the Velocity J2B bundle). See [Plugin: KaizerProxy (Velocity)](Plugin-KaizerProxy).
+   - On **every backend**: put **`KaizerCore-1.1.1.jar`** + `floodgate-spigot.jar` in `plugins/`, copy **`plugins/floodgate/key.pem`** from Velocity into each backend's `plugins/floodgate/`, copy `bedrockhex.json` to `plugins/KaizerCore/`, and copy `kaizerj2b.mcpack` to **`plugins/KaizerCore/packs/`** (included automatically in the Velocity J2B bundle). See [Plugin: KaizerProxy (Velocity)](Plugin-KaizerProxy).
 
 ---
 
@@ -117,5 +117,5 @@ pack อย่าง **MMOItems / ItemsAdder / Nexo / Oraxen** วาดกา�
 
 ### การติดตั้งบนเซิร์ฟเวอร์
 1. กด **Export** จากแท็บ **J2B** (เลือกแพลตฟอร์ม Geyser ให้ตรงกับเซิร์ฟ เช่น `Spigot / Paper` หรือ `Velocity`)
-2. **เซิร์ฟเดี่ยว (`Geyser-Spigot`):** วาง `kaizerj2b.mcpack` ใน `plugins/Geyser-Spigot/packs/`, `geyser_item_mappings.json` ใน `custom_mappings/`, `bedrockhex.json` ใน `plugins/KaizerCore/` และใส่ **`KaizerCore-1.1.0.jar`** ใน `plugins/` + **`KaizerExtension-1.0.3.jar`** ใน `extensions/` ของ Geyser แล้วรีสตาร์ต
-3. **Velocity Proxy (`Geyser-Velocity`):** ฝั่ง Velocity วาง `kaizerj2b.mcpack`, `custom_mappings`, **`KaizerProxy-1.0.0.jar`**, **`KaizerExtension-1.0.3.jar`** และตั้ง **`send-floodgate-data: true`** ใน `plugins/floodgate/config.yml` ส่วนฝั่ง Backend ทุกเครื่องลง **`KaizerCore-1.1.0.jar`**, `floodgate-spigot.jar`, ก๊อปปี้ **`plugins/floodgate/key.pem`** จาก Velocity มาวางทับ, วาง `bedrockhex.json` และก๊อปปี้ `kaizerj2b.mcpack` ใส่ใน **`plugins/KaizerCore/packs/`** (J2B Export สำหรับ Velocity ใส่มาให้ใน zip อัตโนมัติ) ดูคู่มือเต็มที่ [Plugin: KaizerProxy (Velocity)](Plugin-KaizerProxy)
+2. **เซิร์ฟเดี่ยว (`Geyser-Spigot`):** วาง `kaizerj2b.mcpack` ใน `plugins/Geyser-Spigot/packs/`, `geyser_item_mappings.json` ใน `custom_mappings/`, `bedrockhex.json` ใน `plugins/KaizerCore/` และใส่ **`KaizerCore-1.1.1.jar`** ใน `plugins/` + **`KaizerExtension-1.0.3.jar`** ใน `extensions/` ของ Geyser แล้วรีสตาร์ต
+3. **Velocity Proxy (`Geyser-Velocity`):** ฝั่ง Velocity วาง `kaizerj2b.mcpack`, `custom_mappings`, **`KaizerProxy-1.0.0.jar`**, **`KaizerExtension-1.0.3.jar`** และตั้ง **`send-floodgate-data: true`** ใน `plugins/floodgate/config.yml` ส่วนฝั่ง Backend ทุกเครื่องลง **`KaizerCore-1.1.1.jar`**, `floodgate-spigot.jar`, ก๊อปปี้ **`plugins/floodgate/key.pem`** จาก Velocity มาวางทับ, วาง `bedrockhex.json` และก๊อปปี้ `kaizerj2b.mcpack` ใส่ใน **`plugins/KaizerCore/packs/`** (J2B Export สำหรับ Velocity ใส่มาให้ใน zip อัตโนมัติ) ดูคู่มือเต็มที่ [Plugin: KaizerProxy (Velocity)](Plugin-KaizerProxy)

@@ -8,8 +8,8 @@
 
 Design interactive **mouse-driven menus** once in **GUI Studio** (switch using the **GUI** tab on the top bar or **File → Switch to GUI Studio**) and export for **both Java and Bedrock**:
 
-- **Java (`KaizerCore` plugin):** Renders the menu in front of the player as `TextDisplay` holograms. With **PacketEvents**, the player's camera is locked so mouse movement moves a custom cursor (left-click presses, sneak exits; without PacketEvents, the crosshair aims at buttons).
-- **Bedrock (`ui/server_form.json`):** Sends a Geyser/Floodgate `SimpleForm` whose exported `.mcpack` redraws the form with your layout, custom buttons, animations, and 3D paper doll.
+- **Java (`KaizerCore 1.1.1+`):** Choose per page between **Real mouse** (Minecraft `1.21.6+` native Dialog window with a real cursor, blurred background, 4× crisp static layers, inline pixel controls, and 3D custom/vanilla icons — falls back to Hologram automatically on older clients) or **Hologram** (`TextDisplay` floating panels + PacketEvents camera-locked cursor).
+- **Bedrock (`KaizerCore 1.1.1+`):** Real mouse pages render as **Bedrock Dynamic HUD** overlays (zero-flicker Windows & Mobile touch UI with in-place tab switching, RGB hex gradients, hover tooltips, and auto-hidden HUD/minimap); Hologram pages render via `ui/server_form.json` `SimpleForm`.
 
 ---
 
@@ -23,12 +23,11 @@ Design interactive **mouse-driven menus** once in **GUI Studio** (switch using t
 
 | Element | Shortcut | Details |
 |---|---|---|
-| **Image** | Toolbar | Static or multi-frame animated PNG/GIF |
-| **Button** | Toolbar | Custom image + optional Hover image, text label, sound, `closeOnClick`, and list of Actions |
-| **Text** | Toolbar | PlaceholderAPI text, color, scale, shadow, alignment (`left` / `center` / `right`) |
-| **Shape** | `S` | Procedural Pixel-Art or Smooth 2D boxes/rims/wells generated right inside the editor |
-| **Icon** | `O` | 2 offline icon sets + online Iconify search |
-| **Item** | `K` | Minecraft items/blocks (`minecraft:...`), custom items (`itemsadder:`, `nexo:`, `oraxen:`), or live worn/held equipment (`slot:head`, `slot:hand`, etc.). Use **Insert → Download Minecraft assets…** once to fetch 3D inventory icons from Mojang. |
+| **Panel / Image** | `I` (`Shift+I` picture) | Ready-made styled frame (**Panel / Shape / Icon / Picture** in Properties), **UI Presets** (Bedrock Ore UI style + custom 9-slice folder import), or static/animated PNG/GIF |
+| **Button** | Toolbar | Pre-styled buttons with auto hover/off states & contrast labels, tooltips, sound, `closeOnClick`, and Actions |
+| **Text** | Toolbar | PlaceholderAPI & `{variable}` text, color, scale, shadow, alignment (`left` / `center` / `right`) |
+| **Inline Controls & Input** | Toolbar | Pixel-styled **Slider**, **Stepper**, **Segmented**, **Dropdown**, **Switch** (separate On/Off actions), **Checkbox**, **Item Picture**, and native **Input Box** (remembers choices across rejoin/respawn) |
+| **Item / 3D Model** | `K` | Minecraft items/blocks, custom plugin items (`itemsadder:`, `nexo:`, `oraxen:`, `craftengine:` — one-click **Import plugins folder…**), `ModelEngine` / `BetterModel` 3D models, or live equipment (`slot:head`, `slot:hand`). Minecraft assets auto-download on first run (~41 MB once). |
 | **Player Head** | `H` | Live skin head (`%player_name%` or any player/PAPI name, hat layer toggle) |
 | **Player Model** | `L` | Java: real **3D Mannequin entity** (`Paper 1.21.9+`) wearing the player's actual armor/hand items, or flat pixel fallback. Bedrock: `paper_doll_renderer` with `drag` / `gesture_x` turning. Turn modes: `none`, `spin`, `cursor`, `mouse`, `drag`. |
 
@@ -42,17 +41,19 @@ Add one or more actions per button (supports PlaceholderAPI placeholders):
 - `message:<text>` — sends chat message to the player
 - `sound:<id>[;vol;pitch]` — plays sound effect
 - `server:<name>` — transfers player across BungeeCord / Velocity proxy
+- `playertime:day|noon|sunset|night|midnight|reset` · `playerweather:clear|rain|reset` — per-player time/weather
 
-### 4. Menu from Template (`M`) & Motion Animations
+### 4. Ready-Made Templates (`M`), Smart Blocks & Motion Animations
 
-- **Menu from Template (`M`):** 14 layouts (Main Menu, Shop, Warps, Server Selector, Profile, Daily Rewards, Confirm, Leaderboard, Friends, Character, Party, Duel, Wardrobe, etc.) × 23 color kits matching HUD Forge palettes. Supports generating a **linked multi-page menu set** with `/menu` and `/shop` wired automatically.
+- **Complete Sets (`M` → Complete Sets):** Includes **Kaizer Market (`/market`)** with live **zAuctionHouse v4** integration & 3D purchase confirmation (`market_confirm`), **Kaizer Shop + Settings (`/kshop`, `/ksettings`)** with 6 categories / 120 Vault Buy & Sell items, **Real Mouse Market + Settings**, plus 14 single-page layouts × 23 color kits.
+- **Smart Blocks (Live Preview):** Product Grid, Settings Card, Sidebar / Tabs, Header Bar, Shop Item Card, and **Confirm Page** (Buy/Sell or Yes/No).
 - **Motion Animations:** Attach `open`, `intro`, `loop`, `hover`, and `press` keyframe animations to menus and elements, and test everything interactively with **Preview (`P`)**.
 
 ### 5. Export (`Ctrl+E`)
 
-Select your Java resource pack host (`ItemsAdder`, `Nexo`, `Oraxen`, or standalone `zip`) and export:
-- `plugins/KaizerCore/gui/menus/<id>.yml` + `plugins/KaizerCore/gui/studio.yml`
-- `plugins/Geyser-Spigot/packs/<namespace>.mcpack`
+Select your Java resource pack host (`CraftEngine`, `ItemsAdder`, `Nexo`, `Oraxen`, or standalone `zip`) and export:
+- `plugins/KaizerCore/gui/<namespace>/menus/<id>.yml` + `studio.yml`
+- `plugins/Geyser-Spigot/packs/KaizerUI_<namespace>.mcpack` *(or Velocity/BungeeCord pack folder)*
 - Java resource pack files placed into the selected plugin structure
 - Install guide with exact copy/reload steps for your server (see [Plugin: KaizerCore](Plugin-KaizerCore)).
 
@@ -62,8 +63,8 @@ Select your Java resource pack host (`ItemsAdder`, `Nexo`, `Oraxen`, or standalo
 
 ออกแบบเมนูแบบใช้เมาส์คลิกครั้งเดียวใน **GUI Studio** (กดสลับตรงแถบ **GUI** ด้านบน หรือเมนู **File → Switch to GUI Studio**) แล้วใช้งานได้ทั้ง **Java และ Bedrock**:
 
-- **ฝั่ง Java (ปลั๊กอิน `KaizerCore`):** แสดงเมนูเป็น `TextDisplay` hologram ลอยหน้าผู้เล่น หากมี **PacketEvents** จะล็อคกล้องแล้วใช้การขยับเมาส์เลื่อนเคอร์เซอร์ (คลิกซ้ายเพื่อกด, กดย่อ/Sneak เพื่อออก — ถ้าไม่มี PacketEvents จะใช้เป้าเล็งตรงกลางจอแทน)
-- **ฝั่ง Bedrock (`ui/server_form.json`):** ส่งเป็น `SimpleForm` ผ่าน Floodgate/Geyser โดย `.mcpack` ที่ Export จะวาดหน้าฟอร์มใหม่ตาม layout ทำให้ใช้เมาส์และจอสัมผัสได้ตรงกัน
+- **ฝั่ง Java (`KaizerCore 1.1.1+`):** เลือกได้ต่อหน้าเมนูระหว่าง **Real mouse** (หน้าต่าง Dialog ของ Minecraft `1.21.6+` เมาส์จริง ฉากหลังเบลอ ภาพนิ่ง 4× ตัวควบคุมพิกเซล และไอคอน 3D — ตกกลับไปเป็นโฮโลแกรมอัตโนมัติบนเวอร์ชันเก่า) หรือ **Hologram** (`TextDisplay` ลอยพร้อมเคอร์เซอร์เมาส์)
+- **ฝั่ง Bedrock (`KaizerCore 1.1.1+`):** หน้าโหมด Real mouse แสดงผลเป็น **Bedrock Dynamic HUD** แบบไม่กระพริบทั้ง Windows และมือถือ (สลับแท็บสด ไล่สี RGB Hex มี Tooltip ซ่อน HUD/Minimap อัตโนมัติ) ส่วนโหมด Hologram แสดงผ่าน `ui/server_form.json` `SimpleForm`
 
 ---
 
@@ -77,12 +78,11 @@ Select your Java resource pack host (`ItemsAdder`, `Nexo`, `Oraxen`, or standalo
 
 | Element | คีย์ลัด | รายละเอียด |
 |---|---|---|
-| **Image** | แถบเครื่องมือ | รูปภาพนิ่ง หรือรูปเคลื่อนไหวหลายเฟรม |
-| **Button** | แถบเครื่องมือ | ปุ่มกด พร้อมรูปปกติ + รูปตอนชี้เมาส์ (Hover), ข้อความบนปุ่ม, เสียง, ปิดเมนูหลังคลิก และชุด Actions |
-| **Text** | แถบเครื่องมือ | ข้อความรองรับ PlaceholderAPI, สี, ขนาด, เงา และการจัดชิด (`ซ้าย` / `กลาง` / `ขวา`) |
-| **Shape** | `S` | วาดกล่อง/กรอบสไตล์ Pixel Art หรือ Smooth 2D สำเร็จรูปในโปรแกรม |
-| **Icon** | `O` | ไอคอนสำเร็จรูป 2 ชุด (ออฟไลน์) + ค้นหาจาก Iconify ออนไลน์ |
-| **Item** | `K` | ไอคอนไอเทม/บล็อกจริง (`minecraft:...`), ไอเทมปลั๊กอิน (`itemsadder:`, `nexo:`, `oraxen:`) หรือของที่ผู้เล่นใส่อยู่ (`slot:head`, `slot:hand` ฯลฯ) กด **Insert → Download Minecraft assets…** ครั้งเดียวเพื่อให้โปรแกรมแสดงไอคอน 3D ของเกมจริง |
+| **Panel / Image** | `I` (`Shift+I` รูปไฟล์) | กรอบสำเร็จรูปพร้อมใช้ (**Panel / Shape / Icon / Picture**), **UI Presets** สไตล์ Bedrock Ore UI (+ นำเข้า 9-slice เองได้) หรือรูปนิ่ง/เคลื่อนไหว |
+| **Button** | แถบเครื่องมือ | ปุ่มพร้อมสไตล์ในตัว สร้างภาพ hover/off และปรับสีตัวหนังสืออัตโนมัติ มี Tooltip เสียง และชุด Actions |
+| **Text** | แถบเครื่องมือ | ข้อความรองรับ PlaceholderAPI และ `{variable}`, สี, ขนาด, เงา และการจัดชิด (`ซ้าย` / `กลาง` / `ขวา`) |
+| **Inline Controls & Input** | แถบเครื่องมือ | **Slider**, **Stepper**, **Segmented**, **Dropdown**, **Switch** (แยก Action เปิด/ปิด), **Checkbox**, **Item Picture**, และ **Input Box** แบบหน้าต่างพิมพ์/สไลเดอร์ (จำค่าผู้เล่นได้ข้ามการเข้าเกม) |
+| **Item / 3D Model** | `K` | ไอเทม/บล็อก Vanilla, ไอเทมปลั๊กอิน (`itemsadder:`, `nexo:`, `oraxen:`, `craftengine:` — กด **Import plugins folder…** ปุ่มเดียว), โมเดล `ModelEngine`/`BetterModel` หรือของสวมใส่ (`slot:head`, `slot:hand`) โหลด Minecraft assets อัตโนมัติครั้งแรก (~41 MB) |
 | **Player Head** | `H` | หัวสกินผู้เล่น (`%player_name%` หรือชื่อ/PAPI ของคนอื่น, เปิด/ปิดชั้นหมวก Hat) |
 | **Player Model** | `L` | ฝั่ง Java: โมเดล **Mannequin 3D จริง** (`Paper 1.21.9+`) ใส่เกราะ/ของถือตามตัวจริง (หรือโหมดแบนบนเวอร์ชันเก่า) · ฝั่ง Bedrock: `paper_doll_renderer` หมุนดูได้ (`drag` / `mouse` / `cursor` / `spin`) |
 
@@ -96,16 +96,18 @@ Select your Java resource pack host (`ItemsAdder`, `Nexo`, `Oraxen`, or standalo
 - `message:<ข้อความ>` — ส่งข้อความแชทให้ผู้เล่น
 - `sound:<id>[;vol;pitch]` — เล่นเสียงเอฟเฟกต์
 - `server:<ชื่อเซิร์ฟ>` — ย้ายผู้เล่นข้ามเซิร์ฟเวอร์ (BungeeCord / Velocity)
+- `playertime:day|noon|sunset|night|midnight|reset` · `playerweather:clear|rain|reset` — เปลี่ยนเวลา/อากาศเฉพาะผู้เล่นคนนั้น
 
-### 4. เทมเพลต (`M`) และ Motion Animation
+### 4. เทมเพลตพร้อมใช้ (`M`), Smart Blocks และ Motion Animation
 
-- **Menu from Template (`M`):** มี **14 Layout** (Main Menu, Shop, Warps, Server Selector, Profile, Daily Rewards, Confirm, Leaderboard, Friends, Character, Party, Duel, Wardrobe ฯลฯ) × **23 ชุดสี** เข้าคู่กับ HUD Forge — สามารถสร้าง **ชุดเมนูเชื่อมกันทั้งเซ็ต** พร้อมผูก `/menu` และ `/shop` ให้ทันที
+- **Complete Sets (`M` → Complete Sets):** รวม **Kaizer Market (`/market`)** เชื่อม **zAuctionHouse v4** พร้อมหน้ายืนยันซื้อ 3D (`market_confirm`), **Kaizer Shop + Settings (`/kshop`, `/ksettings`)** 6 หมวด 120 ไอเทมซื้อขายด้วย Vault, **Real Mouse Market + Settings**, และ Layout เดี่ยวอีก 14 แบบ × 23 ชุดสี
+- **Smart Blocks (มีพรีวิวสด):** Product Grid, Settings Card, Sidebar / Tabs, Header Bar, Shop Item Card, และ **Confirm Page** (ซื้อ/ขาย หรือ Yes/No)
 - **Motion Animations:** ตั้งค่าแอนิเมชันตอนเปิดเมนู (`open`, `intro`), วนลูป (`loop`), ชี้เมาส์ (`hover`) และกดปุ่ม (`press`) พร้อมกด **`P`** เข้าโหมด Preview ทดสอบจริงในโปรแกรม
 
 ### 5. Export (`Ctrl+E`)
 
-เลือกปลายทาง Resource Pack ฝั่ง Java (`ItemsAdder`, `Nexo`, `Oraxen`, หรือ zip แยก) แล้ว Export จะได้:
-- `plugins/KaizerCore/gui/menus/<id>.yml` + `plugins/KaizerCore/gui/studio.yml`
-- `plugins/Geyser-Spigot/packs/<namespace>.mcpack`
+เลือกปลายทาง Resource Pack ฝั่ง Java (`CraftEngine`, `ItemsAdder`, `Nexo`, `Oraxen`, หรือ zip แยก) แล้ว Export จะได้:
+- `plugins/KaizerCore/gui/<namespace>/menus/<id>.yml` + `studio.yml`
+- `plugins/Geyser-Spigot/packs/KaizerUI_<namespace>.mcpack` *(หรือโฟลเดอร์ Geyser บน Velocity/BungeeCord)*
 - ไฟล์ Resource Pack ฝั่ง Java ตามปลั๊กอินที่เลือก
 - สรุปขั้นตอนนำไปวางและรีโหลดบนเซิร์ฟเวอร์ (ดูเพิ่มเติมที่ [Plugin: KaizerCore](Plugin-KaizerCore))
