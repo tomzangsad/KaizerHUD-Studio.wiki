@@ -2,8 +2,8 @@
 
 [English](#english) · [ภาษาไทย](#ภาษาไทย)
 
-> **100% Free & Open Source (GPL-3.0)** — one visual studio for **Minecraft Java & Bedrock** (via GeyserMC): **HUD Studio**, **GUI Studio**, **Dialogue Studio** and **J2B Pack Converter**, plus the server plugins **KaizerCore**, **KaizerProxy** (Velocity) and **KaizerExtension**.
-> **ใช้งานฟรี 100% (GPL-3.0)** — โปรแกรมเดียวครบสำหรับ **Minecraft Java & Bedrock** (ผ่าน GeyserMC): **HUD Studio**, **GUI Studio**, **Dialogue Studio** และ **J2B Pack Converter** พร้อมปลั๊กอินเซิร์ฟเวอร์ **KaizerCore**, **KaizerProxy** (Velocity) และ **KaizerExtension**
+> **100% Free & Open Source (GPL-3.0)** — one visual studio for **Minecraft Java & Bedrock** (via GeyserMC): **HUD Studio**, **GUI Studio**, **Dialogue Studio** and **J2B Pack Converter**, plus the server plugins **KaizerCore**, **KaizerConverter** *(Zero-PC `/kconvert`)*, **KaizerProxy** (Velocity) and **KaizerExtension**.
+> **ใช้งานฟรี 100% (GPL-3.0)** — โปรแกรมเดียวครบสำหรับ **Minecraft Java & Bedrock** (ผ่าน GeyserMC): **HUD Studio**, **GUI Studio**, **Dialogue Studio** และ **J2B Pack Converter** พร้อมปลั๊กอินเซิร์ฟเวอร์ **KaizerCore**, **KaizerConverter** *(แปลงบนเซิร์ฟ ไม่ต้องใช้คอม)*, **KaizerProxy** (Velocity) และ **KaizerExtension**
 
 ---
 
@@ -18,8 +18,9 @@
 | Build clickable menus (shops, settings, warps) | [GUI Studio Guide](GUI-Studio-Guide) |
 | Write branching NPC dialogues | [Dialogue Studio Guide](Dialogue-Studio) |
 | Convert a Java resource pack to Bedrock | [J2B Pack Converter](J2B-Pack-Converter) |
+| **No PC?** Auto-convert packs, `.bbmodel`, dialogues & HUDs directly on the server | [KaizerConverter (`/kconvert`)](Plugin-KaizerConverter) |
 | Build menus & HUDs by chatting with an AI (Claude, Antigravity, Gemini…) | [MCP & AI Assistants](MCP-AI-Assistants) — setup + copy-paste starter templates |
-| Set up the server plugins | [KaizerCore](Plugin-KaizerCore) · [KaizerProxy (Velocity)](Plugin-KaizerProxy) · [KaizerExtension](Plugin-KaizerExtension) |
+| Set up the server plugins | [KaizerCore](Plugin-KaizerCore) · [KaizerConverter](Plugin-KaizerConverter) · [KaizerProxy (Velocity)](Plugin-KaizerProxy) · [KaizerExtension](Plugin-KaizerExtension) |
 | Build custom Addons (`.jar`) or wire menus with **Skript** | [Addons & Skript Guide](Addons-and-Skript) |
 | Fix a problem | [FAQ & Troubleshooting](FAQ-and-Troubleshooting) |
 
@@ -29,6 +30,7 @@ From **[GitHub Releases](https://github.com/tomzangsad/KaizerHUD-Studio/releases
 
 - `KaizerHUD-Studio_*_x64-setup.exe` — **Windows Installer** *(recommended — In-App Auto-Updater)*
 - `KaizerCore-1.1.2.jar` — **Server plugin** *(Paper / Purpur / Folia `1.21.x–26.x`)*
+- `KaizerConverter-1.0.0.jar` *(upcoming `v1.2.3`)* — **Zero-PC server-side converter** *(run `/kconvert` directly on Paper/Purpur/Folia — requires `KaizerCore` + `Floodgate`)*
 - `KaizerProxy-1.0.0.jar` — **Velocity proxy plugin** *(for networks running Geyser on Velocity)*
 - `KaizerExtension-1.0.3.jar` — **Geyser 2.12+ extension** *(for J2B 3D furniture/displays, BetterModel/ModelEngine, custom elytra)*
 - `KaizerHUD-Studio_*_amd64.AppImage` / `.deb` — **Linux Desktop App**
@@ -69,8 +71,9 @@ Connect Claude, Google Antigravity, Gemini CLI or any MCP app in 2 minutes. Then
 | สร้างเมนูคลิกได้ (ร้านค้า ตั้งค่า วาร์ป) | [GUI Studio Guide](GUI-Studio-Guide) |
 | เขียนบทสนทนา NPC แยกเส้นทาง | [Dialogue Studio Guide](Dialogue-Studio) |
 | แปลง resource pack Java เป็น Bedrock | [J2B Pack Converter](J2B-Pack-Converter) |
+| **ไม่มีคอม?** แปลงแพ็ก, `.bbmodel`, บทสนทนา และ HUD บนเซิร์ฟโดยตรง | [KaizerConverter (`/kconvert`)](Plugin-KaizerConverter) |
 | สร้างเมนูและ HUD แค่คุยกับ AI (Claude, Antigravity, Gemini…) | [MCP & AI Assistants](MCP-AI-Assistants) — วิธีติดตั้ง + template เริ่มต้นให้ copy ไปใช้ |
-| ติดตั้งปลั๊กอินเซิร์ฟเวอร์ | [KaizerCore](Plugin-KaizerCore) · [KaizerProxy (Velocity)](Plugin-KaizerProxy) · [KaizerExtension](Plugin-KaizerExtension) |
+| ติดตั้งปลั๊กอินเซิร์ฟเวอร์ | [KaizerCore](Plugin-KaizerCore) · [KaizerConverter](Plugin-KaizerConverter) · [KaizerProxy (Velocity)](Plugin-KaizerProxy) · [KaizerExtension](Plugin-KaizerExtension) |
 | สร้าง Addon (`.jar`) หรือเชื่อมเมนูด้วย **Skript** | [Addons & Skript Guide](Addons-and-Skript) |
 | แก้ปัญหา | [FAQ & Troubleshooting](FAQ-and-Troubleshooting) |
 
@@ -80,6 +83,7 @@ Connect Claude, Google Antigravity, Gemini CLI or any MCP app in 2 minutes. Then
 
 - `KaizerHUD-Studio_*_x64-setup.exe` — **ตัวติดตั้ง Windows** *(แนะนำ — อัปเดตในแอปอัตโนมัติ)*
 - `KaizerCore-1.1.2.jar` — **ปลั๊กอินเซิร์ฟเวอร์** *(Paper / Purpur / Folia `1.21.x–26.x`)*
+- `KaizerConverter-1.0.0.jar` *(เตรียมปล่อยใน `v1.2.3`)* — **ปลั๊กอินแปลงไฟล์บนเซิร์ฟโดยตรง (ไม่ต้องใช้คอม)** *(พิมพ์ `/kconvert` — ใช้คู่กับ `KaizerCore` + `Floodgate`)*
 - `KaizerProxy-1.0.0.jar` — **ปลั๊กอิน Velocity Proxy** *(สำหรับเครือข่ายที่รัน Geyser บน Velocity)*
 - `KaizerExtension-1.0.3.jar` — **Geyser 2.12+ extension** *(สำหรับ J2B เฟอร์นิเจอร์ 3D/Display, BetterModel/ModelEngine, elytra)*
 - `KaizerHUD-Studio_*_amd64.AppImage` / `.deb` — **โปรแกรมสำหรับ Linux**

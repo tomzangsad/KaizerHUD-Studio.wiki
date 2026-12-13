@@ -14,7 +14,7 @@ When **Geyser** runs on a **Velocity proxy** instead of on the Paper/Purpur/Foli
 - **Custom 2D / 3D Elytras** (`kaizer:elytra` property synced on `minecraft:player`, including F5 self-view and other players)
 - **Universal Display & Furniture Bridge** (`kaizer:item_display` MoLang transforms, tint, billboard, mode, and uniform scale fallback)
 - **Native 1-Entity ModelEngine 4 & BetterModel 3.x** (`kaizer_meg:*` animations, bone visibility, hurt tint, scale)
-- **Live Sync Bedrock Packs** (chunked transfer with SHA-1 verification, saved in `plugins/kaizerproxy/packs/` and handed out on next Bedrock join via `SessionLoadResourcePacksEvent`)
+- **Live Sync Bedrock Packs & `KaizerConverter` Streaming** (chunked transfer with SHA-1 verification — streams Live Sync packs to `plugins/kaizerproxy/packs/` AND streams [KaizerConverter](Plugin-KaizerConverter) `.mcpack` packs + Geyser `custom_mappings/geyser_{item,block}_mappings.json` straight into `Geyser-Velocity`)
 - **Bedrock Player Detection & Extension Discovery** (tells backends who is a Bedrock player and which Geyser extensions such as `KaizerExtension` are loaded on the proxy)
 - **HUD, Minimap, BedrockHex, Custom Tooltips & Menus** (work natively over Velocity — menus/dialogue forms use Floodgate on each backend)
 
@@ -70,7 +70,7 @@ bedrock:
 - **Custom 2D / 3D Elytra** (ซิงก์ `kaizer:elytra` บน `minecraft:player` ทั้งมุมมองตัวเอง F5 และผู้เล่นอื่น)
 - **Universal Display & Furniture Bridge** (`kaizer:item_display` ทั้งตำแหน่ง หมุน ย่อขยาย สี tint และ billboard)
 - **ModelEngine 4 & BetterModel 3.x แบบ 1 Entity** (`kaizer_meg:*` แอนิเมชัน ซ่อนกระดูก แฟลชแดงตอนโดนตี และ scale)
-- **Live Sync Bedrock Pack** (ส่ง `.mcpack` ข้ามมาเก็บใน `plugins/kaizerproxy/packs/` พร้อมตรวจ SHA-1 แล้วแจกให้ผู้เล่น Bedrock ตั้งแต่รอบเข้าเกมถัดไป)
+- **Live Sync Bedrock Pack และสตรีมไฟล์จาก `KaizerConverter`** (ส่ง `.mcpack` ข้ามมาเก็บใน `plugins/kaizerproxy/packs/` พร้อมตรวจ SHA-1 และสตรีมแพ็ก/ไฟล์ `custom_mappings/geyser_{item,block}_mappings.json` จาก [KaizerConverter](Plugin-KaizerConverter) เข้า `Geyser-Velocity` โดยตรง)
 - **แจ้งสถานะผู้เล่น Bedrock และรายชื่อ Extension บน Proxy** (เช่น `KaizerExtension`) กลับไปให้ทุก backend
 - **HUD, Minimap, BedrockHex, Custom Tooltip และเมนู/บทสนทนา** (ทำงานผ่าน Velocity ได้ครบ — เมนูฟอร์มใช้ Floodgate บน backend)
 

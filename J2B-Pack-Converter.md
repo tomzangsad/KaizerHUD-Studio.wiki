@@ -8,6 +8,8 @@
 
 **J2B Pack Converter** is KaizerHUD Studio's built-in compiler that turns Java Edition resource packs, custom-content plugin configs, and ModelEngine 4 `.bbmodel` blueprints into compact, high-fidelity **Bedrock `.mcpack`** + **Geyser V2** mappings.
 
+> **No PC?** See **[Plugin: KaizerConverter](Plugin-KaizerConverter)** to run full J2B, `.bbmodel`, dialogue, and HUD conversion directly on your Minecraft server via `/kconvert`.
+
 ### Supported Input Sources
 - **CraftEngine** (items, blocks, armor, templates, furniture, fonts/emojis, GUI overlays, `minecraft:` namespace models)
 - **ItemsAdder / Nexo / Oraxen** (custom items, blocks, armor, furniture, fonts, GUIs)

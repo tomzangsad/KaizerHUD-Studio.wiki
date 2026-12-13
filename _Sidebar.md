@@ -23,6 +23,7 @@
 
 ### Server Plugins
 - [KaizerCore (All-in-One Plugin)](Plugin-KaizerCore)
+- [KaizerConverter (Zero-PC `/kconvert`)](Plugin-KaizerConverter)
 - [Addons & Skript Guide](Addons-and-Skript)
 - [KaizerProxy (Velocity Proxy)](Plugin-KaizerProxy)
 - [KaizerExtension (Geyser 2.12+)](Plugin-KaizerExtension)
